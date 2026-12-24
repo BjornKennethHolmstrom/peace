@@ -1,11 +1,13 @@
 // src/app/[locale]/page.tsx
 
+import { use } from 'react';
 import Link from 'next/link';
 import { useTranslations } from 'next-intl'
-import { unstable_setRequestLocale } from 'next-intl/server'
+import { setRequestLocale } from 'next-intl/server'
 
-export default function HomePage({ params: { locale } }: { params: { locale: string } }) {
-  unstable_setRequestLocale(locale)
+export default function HomePage({ params }: { params: Promise<{ locale: string }> }) {
+  const { locale } = use(params);
+  setRequestLocale(locale)
   const t = useTranslations('Index')
 
   return (

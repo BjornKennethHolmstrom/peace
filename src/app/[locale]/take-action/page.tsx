@@ -1,11 +1,13 @@
 'use client';
 
 import React from 'react';
-import { useTranslations } from 'next-intl';
+import Link from 'next/link';
+import { useLocale, useTranslations } from 'next-intl';
 import Card from '@/components/ui/card';
 
 export default function DirectActionPage() {
   const t = useTranslations('DirectActions');
+  const locale = useLocale();
 
   return (
     <div className="max-w-4xl mx-auto p-6">
@@ -65,12 +67,12 @@ export default function DirectActionPage() {
         <Card className="p-6">
           <h2 className="text-xl font-medium mb-4">{t('sections.discord.title')}</h2>
           <p className="text-gray-600 mb-4">{t('sections.discord.description')}</p>
-          <a 
-            href="/discord"
+          <Link
+            href={`/${locale}/discord`}
             className="inline-block px-6 py-3 bg-black text-white hover:bg-gray-800 transition-colors rounded"
           >
             {t('sections.discord.button')}
-          </a>
+          </Link>
         </Card>
       </div>
     </div>

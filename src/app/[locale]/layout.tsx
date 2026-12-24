@@ -1,7 +1,7 @@
 import { Inter } from 'next/font/google'
 import { notFound } from 'next/navigation'
 import { NextIntlClientProvider } from 'next-intl'
-import { unstable_setRequestLocale } from 'next-intl/server'
+import { setRequestLocale } from 'next-intl/server'
 import Header from '@/components/layout/Header'
 import Footer from '@/components/layout/Footer'
 import { locales, isValidLocale, isRtlLocale } from '@/config/i18n'
@@ -13,7 +13,7 @@ export function generateStaticParams() {
   return locales.map((locale) => ({ locale }))
 }
 
-export function generateMetadata({ params: { locale } }: { params: { locale: string } }) {
+export function generateMetadata() {
   return {
     title: 'peace',
     description: 'Global peace for humanity',
@@ -27,13 +27,15 @@ export function generateMetadata({ params: { locale } }: { params: { locale: str
 
 export default async function LocaleLayout({
   children,
-  params: { locale }
+  params
 }: {
   children: React.ReactNode
-  params: { locale: string }
+  params: Promise<{ locale: string }>
 }) {
+  const { locale } = await params
+
   // Enable static rendering
-  unstable_setRequestLocale(locale)
+  setRequestLocale(locale)
 
   // Validate the locale
   if (!isValidLocale(locale)) notFound()

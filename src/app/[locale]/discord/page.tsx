@@ -1,5 +1,6 @@
+import { use } from 'react';
 import { useTranslations } from 'next-intl';
-import { unstable_setRequestLocale } from 'next-intl/server';
+import { setRequestLocale } from 'next-intl/server';
 
 // Add static params generation
 export function generateStaticParams() {
@@ -16,9 +17,10 @@ export function generateStaticParams() {
   ];
 }
 
-export default function DiscordPage({ params: { locale } }: { params: { locale: string } }) {
+export default function DiscordPage({ params }: { params: Promise<{ locale: string }> }) {
+  const { locale } = use(params);
   // Enable static rendering
-  unstable_setRequestLocale(locale);
+  setRequestLocale(locale);
   
   const t = useTranslations('Discord');
 

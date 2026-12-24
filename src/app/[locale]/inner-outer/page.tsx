@@ -1,6 +1,7 @@
 // src/app/[locale]/inner-outer/page.tsx
+import { use } from 'react';
 import { useTranslations } from 'next-intl';
-import { unstable_setRequestLocale } from 'next-intl/server';
+import { setRequestLocale } from 'next-intl/server';
 import Link from 'next/link';
 
 export function generateStaticParams() {
@@ -17,8 +18,9 @@ export function generateStaticParams() {
   ];
 }
 
-export default function InnerOuterPage({ params: { locale } }: { params: { locale: string } }) {
-  unstable_setRequestLocale(locale);
+export default function InnerOuterPage({ params }: { params: Promise<{ locale: string }> }) {
+  const { locale } = use(params);
+  setRequestLocale(locale);
   const t = useTranslations('InnerOuter');
 
   return (
