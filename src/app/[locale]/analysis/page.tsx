@@ -114,7 +114,7 @@ export default function AnalysisPage() {
       </section>
 
       {/* Case Studies */}
-      <CaseStudy translationKey="ukraineConflict" />
+      <CaseStudy />
 
       {/* Paths Forward */}
       <PathsToPeace />

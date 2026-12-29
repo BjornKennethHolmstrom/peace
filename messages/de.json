@@ -25,7 +25,8 @@
     "innerOuter": "Innen → Außen",
     "analysis": "Analyse",
     "takeAction": "Aktiv Werden",
-    "discord": "Discord Beitreten"
+    "discord": "Discord Beitreten",
+    "about": "Über"
   },
   "TakeAction": {
     "title": "Aktiv Werden",
@@ -270,7 +271,7 @@
       "sovereignty": {
         "title": "1. Die Souveränitätsfalle",
         "structural": "Staaten können keine mehrdeutigen territorialen Regelungen akzeptieren, ohne dies als existenzielle Niederlage zu sehen",
-        "consciousness": "Wir verschmelzen Identität mit Land und sehen Gebietsverluste als kulturellen Tod statt als administrative Änderung",
+        "consciousness": "Wir verschmelzen Identität mit Land, sodass sich der Verlust von Gebiet wie ein Verlust unserer selbst anfühlen kann. Wo es um das Zuhause und die Freiheit von Menschen geht, ist der Verlust real und nicht nur ein Gefühl",
         "structures": "Metasouveräne Rahmenbedingungen, bioregionale Governance, die binäre Grenzen überwindet",
         "mindsets": "Fluide Identitäten, die mehrere Zugehörigkeiten (lokal, regional, menschlich, planetar) zulassen"
       },
@@ -298,42 +299,95 @@
     },
     "caseStudies": {
       "ukraineConflict": {
-        "title": "Fallstudie: Der Russland-Ukraine-Konflikt",
-        "description": "Der andauernde Konflikt in der Ukraine verdeutlicht, wie diese Barrieren sowohl auf struktureller als auch auf Bewusstseinsebene wirken. Das Verständnis beider Dimensionen hilft uns, Lösungen zu entwickeln, die die Ursachen angehen.",
-        "perspectives": {
-          "title": "Schlüsselperspektiven",
-          "0": {
-            "title": "Sicherheit und Stabilität",
-            "description": "Sowohl in der russischen Führung als auch in westlichen Bedenken präsent",
-            "points": [
-              "Russland nimmt die NATO-Osterweiterung als Bedrohung seiner traditionellen Einflusssphäre wahr",
-              "Der Westen sieht die NATO als Verteidigungsbündnis, das demokratische Werte wahrt"
-            ]
-          },
-          "1": {
-            "title": "Identität und Macht",
-            "description": "In russischen und einigen ukrainischen Narrativen präsent",
-            "points": [
-              "Die russische Führung betont den Erhalt kultureller und historischer Bindungen zur Ukraine",
-              "Befürworter der ukrainischen Souveränität priorisieren Selbstbestimmung und Widerstand gegen externe Kontrolle"
-            ]
-          },
-          "2": {
-            "title": "Fortschritt und Wohlstand",
-            "description": "Ein Fokus der ukrainischen Reformbewegungen und westlichen Verbündeten",
-            "points": [
-              "Die Ukraine strebt die Integration in westliche Wirtschafts- und Politiksysteme an, um sich zu modernisieren und zu florieren",
-              "Westliche Nationen priorisieren die Entwicklung der Ukraine als Teil eines stabilen, demokratischen Europas"
-            ]
-          },
-          "3": {
-            "title": "Inklusivität und Harmonie",
-            "description": "Sichtbar in Basis-Friedensbemühungen und Teilen der ukrainischen Gesellschaft",
-            "points": [
-              "Viele Ukrainer und internationale Vermittler setzen sich für Menschenrechte und kulturelle Vielfalt ein",
-              "Basisorganisationen bemühen sich, das Vertrauen zwischen gespaltenen Gemeinschaften wiederaufzubauen"
-            ]
+        "title": "Fallstudie: Russlands Krieg gegen die Ukraine",
+        "updated": "Zuletzt aktualisiert: Dezember 2026",
+        "what": {
+          "title": "Was geschehen ist",
+          "p1": "2014 annektierte Russland die Krim, und im Donbas im Osten der Ukraine begannen Kämpfe. Am 24. Februar 2022 begann Russland eine umfassende Invasion. Eine Woche später stimmten 141 Staaten in der UN-Generalversammlung dafür, die Aggression zu verurteilen und den Abzug der russischen Truppen zu fordern.",
+          "p2": "Während dieser Text entsteht, geht der Krieg weiter. Kurze Waffenruhen kamen und gingen, doch die Kämpfe haben nicht aufgehört.",
+          "p3": "Einen Krieg verstehen zu wollen heißt nicht, ihn zu entschuldigen. Alle Beteiligten haben Ängste und Interessen, aber es war Russlands Führung, die sich für die Invasion entschied, und sie trägt die Verantwortung dafür."
+        },
+        "people": {
+          "title": "Die Menschen, die ihn erleben",
+          "p1": "Bis Ende November 2026 hatten die Vereinten Nationen in der Ukraine mehr als 18.000 getötete und mehr als 59.000 verletzte Zivilpersonen bestätigt. Die tatsächlichen Zahlen sind wahrscheinlich deutlich höher.",
+          "p2": "Millionen Menschen mussten ihr Zuhause verlassen. Andere leben unter Besatzung, Kinder wurden nach Russland gebracht, und auf beiden Seiten wurden sehr viele Soldatinnen und Soldaten getötet oder verwundet. Jedes Gespräch über Frieden muss bei diesen Menschen beginnen."
+        },
+        "views": {
+          "title": "Was Menschen wollen und fürchten",
+          "intro": "Dies sind nur grobe Umrisse. Kein Land spricht mit einer Stimme, und eine Sicht zu beschreiben heißt nicht, ihr zuzustimmen.",
+          "items": {
+            "0": {
+              "title": "Die Ukraine",
+              "text": "Die Ukraine will selbst über ihre Zukunft entscheiden und vor einem neuen Angriff sicher sein. Viele Menschen dort fürchten, dass ein Frieden ohne echte Garantien Russland nur Zeit für einen neuen Krieg gäbe und die Menschen in den besetzten Gebieten im Stich ließe."
+            },
+            "1": {
+              "title": "Russlands Führung",
+              "text": "Der Kreml sagt, das Wachstum der NATO bedrohe Russland und er schütze russischsprachige Menschen. Er hat auch infrage gestellt, dass die Ukrainer eine eigene Nation sind. Die Ukraine und ihre Verbündeten weisen all das als Kriegsgrund zurück."
+            },
+            "2": {
+              "title": "Menschen in Russland",
+              "text": "Wer sich gegen den Krieg ausspricht, riskiert Gefängnis. Deshalb ist schwer zu wissen, was die Menschen wirklich denken. Manche haben trotzdem protestiert, und viele haben das Land verlassen."
+            },
+            "3": {
+              "title": "Die Verbündeten der Ukraine",
+              "text": "Die Verbündeten der Ukraine wollen, dass der Krieg endet, ohne der Welt zu zeigen, dass Grenzen mit Gewalt verschoben werden können. Sie fürchten auch, dass sich der Krieg ausweiten könnte, und sind sich nicht immer einig, was zu tun ist."
+            }
           }
+        },
+        "barriers": {
+          "title": "Wie sich die vier Barrieren zeigen",
+          "items": {
+            "0": {
+              "title": "Souveränität",
+              "text": "Für die Ukraine ist Land nicht nur eine Linie auf der Karte. Es sind Menschen, ihr Zuhause und das Recht, als Land zu existieren."
+            },
+            "1": {
+              "title": "Ressourcen",
+              "text": "Energie und Getreide wurden als Druckmittel eingesetzt, und das größte Atomkraftwerk Europas ist seit 2022 besetzt."
+            },
+            "2": {
+              "title": "Wettbewerb",
+              "text": "Wenn Großmächte den Krieg als Wettstreit untereinander sehen, geraten die Menschen, die in ihm leben, leicht in Vergessenheit."
+            },
+            "3": {
+              "title": "Trittbrettfahren",
+              "text": "Manche verdienen am Krieg oder am Umgehen von Sanktionen, während andere den Preis dafür zahlen."
+            }
+          }
+        },
+        "needs": {
+          "title": "Was ein dauerhafter Frieden braucht",
+          "intro": "Ein Waffenstillstand würde Leben retten. Damit der Frieden hält, braucht es mehr:",
+          "items": {
+            "0": {
+              "title": "Sicherheit",
+              "text": "Sicherheitsgarantien, die stark genug sind, um einen neuen Angriff auf die Ukraine zu verhindern."
+            },
+            "1": {
+              "title": "Freie Entscheidung",
+              "text": "Grenzen dürfen nicht mit Gewalt verändert werden, und nichts über die Ukraine sollte ohne die Ukraine entschieden werden."
+            },
+            "2": {
+              "title": "Gerechtigkeit",
+              "text": "Rechenschaft für Kriegsverbrechen und für die Entscheidung zur Invasion sowie die Rückkehr der Gefangenen und der deportierten Kinder."
+            },
+            "3": {
+              "title": "Würde",
+              "text": "Rechte und Sicherheit für alle, welche Sprache sie auch sprechen, und echte Mitsprache für diejenigen, die am meisten verloren haben."
+            },
+            "4": {
+              "title": "Raum für Vertrauen",
+              "text": "Eine Zukunft, in der sich auch Russland sicher fühlen kann, ohne seine Nachbarn zu kontrollieren. Das kann Generationen dauern. Grenzen können an Bedeutung verlieren, aber nur, wenn Menschen sich sicher fühlen, niemals durch Gewalt."
+            }
+          },
+          "closing": "Innere Arbeit kann nichts davon ersetzen. Aber sie kann uns helfen, zwei Wahrheiten zugleich zu halten: dass großes Unrecht geschehen ist und dass die Menschen auf der anderen Seite Menschen sind."
+        },
+        "sources": {
+          "title": "Quellen",
+          "un": "UN-Generalversammlung: Resolution zur Aggression gegen die Ukraine (2022)",
+          "ohchr": "UN-Menschenrechtsbüro: Schutz der Zivilbevölkerung in der Ukraine",
+          "icc": "Internationaler Strafgerichtshof: Situation in der Ukraine",
+          "tribunal": "Europarat: Sondertribunal für das Verbrechen der Aggression gegen die Ukraine"
         }
       }
     },
@@ -469,13 +523,7 @@
         }
       }
     },
-    "omega": {
-      "title": "Die Verbindung zum Omega-Beweis",
-      "summary": "Neuere Forschungen zeigen, dass das derzeitige internationale System strukturell keinen Frieden schaffen kann, egal wie gut die Friedensabkommen gestaltet sind. Das System selbst – aufgebaut auf absoluter Souveränität, Ressourcenwettbewerb und Nullsummendenken – macht dauerhaften Frieden architektonisch unmöglich.",
-      "connection": "Aber neue Strukturen erfordern Menschen, die bereit sind, sie aufzubauen und zu akzeptieren. Man kann keine planetare Governance mit nationalistischem Bewusstsein aufbauen. Man kann keine Ressourcen-Allmende mit Mangeldenken schaffen. Man kann keine Kooperationsrahmen mit Wettbewerbsdenken etablieren.",
-      "key": "Hier wird Bewusstseinsarbeit essenziell: Sie schafft die Menschen, die fähig sind, neue Strukturen zu bauen und zu bewohnen."
-    },
-    "meaning": {
+"meaning": {
       "title": "Was das für Sie bedeutet",
       "points": [
         "Studieren Sie die strukturellen Probleme, die Frieden verhindern (siehe Analyseseite)",
@@ -491,6 +539,25 @@
       "understanding": "Verständnis",
       "analysis": "Analyse",
       "action": "Handeln"
+    }
+  },
+  "About": {
+    "title": "Über diese Seite",
+    "intro": "Ich heiße Björn Kenneth Holmström und habe diese Seite erstellt. Sie beruht auf einer einfachen Überzeugung: Frieden braucht sowohl bessere Strukturen zwischen uns als auch einen Wandel darin, wie wir einander sehen.",
+    "ai": {
+      "title": "Mit KI erstellt",
+      "p1": "Ein großer Teil des Textes wurde mithilfe von KI geschrieben, und auch die Übersetzungen entstanden mit KI. Sie können Fehler enthalten, und manches klingt in Ihrer Sprache vielleicht anders, als ich es gemeint habe.",
+      "p2": "Wenn etwas falsch, verletzend oder schlecht übersetzt ist, sagen Sie es mir bitte."
+    },
+    "limits": {
+      "title": "Was diese Seite ist und was nicht",
+      "p1": "Dies ist ein Ort zum Nachdenken. Er ist weder eine Nachrichtenquelle noch fachliche Beratung. Kriege verändern sich schneller als diese Seite, deshalb prüfen Sie wichtige Fakten bitte auch anderswo.",
+      "p2": "Ich kann nicht für die Menschen sprechen, deren Kriege hier beschrieben werden. Wo ihre Stimmen etwas anderes sagen, hören Sie zuerst auf sie."
+    },
+    "contact": {
+      "title": "Kontakt",
+      "text": "Sie erreichen mich über die Projektseite auf GitHub:",
+      "link": "Schreiben Sie mir auf GitHub"
     }
   }
 }

@@ -25,7 +25,8 @@
     "innerOuter": "Intérieur → Extérieur",
     "analysis": "Analyse",
     "takeAction": "Agir",
-    "discord": "Rejoindre Discord"
+    "discord": "Rejoindre Discord",
+    "about": "À propos"
   },
   "TakeAction": {
     "title": "Agir",
@@ -270,7 +271,7 @@
       "sovereignty": {
         "title": "1. Le piège de la souveraineté",
         "structural": "Les États ne peuvent accepter des arrangements territoriaux ambigus sans y voir une défaite existentielle",
-        "consciousness": "Nous fusionnons l'identité avec la terre, considérant la perte de territoire comme une mort culturelle plutôt qu'un changement administratif",
+        "consciousness": "Nous fusionnons l'identité avec la terre, si bien que perdre un territoire peut donner l'impression de se perdre soi-même. Là où il s'agit du foyer et de la liberté des gens, cette perte est réelle et n'est pas seulement un sentiment",
         "structures": "Cadres méta-souverains, gouvernance biorégionale qui transcende les frontières binaires",
         "mindsets": "Identités fluides pouvant contenir de multiples appartenances (locale, régionale, humaine, planétaire)"
       },
@@ -298,42 +299,95 @@
     },
     "caseStudies": {
       "ukraineConflict": {
-        "title": "Étude de cas : Le conflit Russie-Ukraine",
-        "description": "Le conflit actuel en Ukraine illustre comment ces obstacles opèrent à la fois aux niveaux structurel et de la conscience. Comprendre les deux dimensions nous aide à élaborer des solutions qui s'attaquent aux causes profondes.",
-        "perspectives": {
-          "title": "Perspectives clés",
-          "0": {
-            "title": "Sécurité et stabilité",
-            "description": "Présent à la fois dans le leadership russe et les préoccupations occidentales",
-            "points": [
-              "La Russie perçoit l'expansion de l'OTAN comme une menace pour sa sphère d'influence traditionnelle",
-              "L'Occident considère l'OTAN comme une alliance défensive défendant les valeurs démocratiques"
-            ]
-          },
-          "1": {
-            "title": "Identité et pouvoir",
-            "description": "Présent dans les récits russes et certains récits ukrainiens",
-            "points": [
-              "Le leadership russe insiste sur la préservation des liens culturels et historiques avec l'Ukraine",
-              "Les défenseurs de la souveraineté ukrainienne priorisent l'autodétermination et la résistance au contrôle extérieur"
-            ]
-          },
-          "2": {
-            "title": "Progrès et prospérité",
-            "description": "Un point central pour les mouvements de réforme ukrainiens et les alliés occidentaux",
-            "points": [
-              "L'Ukraine cherche à s'intégrer aux systèmes économiques et politiques occidentaux pour se moderniser et prospérer",
-              "Les nations occidentales priorisent le développement de l'Ukraine en tant que partie d'une Europe stable et démocratique"
-            ]
-          },
-          "3": {
-            "title": "Inclusivité et harmonie",
-            "description": "Visible dans les efforts de paix locaux et certaines parties de la société ukrainienne",
-            "points": [
-              "De nombreux Ukrainiens et médiateurs internationaux plaident pour les droits de l'homme et la diversité culturelle",
-              "Les organisations locales s'efforcent de reconstruire la confiance entre les communautés divisées"
-            ]
+        "title": "Étude de cas : La guerre de la Russie contre l'Ukraine",
+        "updated": "Dernière mise à jour : décembre 2026",
+        "what": {
+          "title": "Ce qui s'est passé",
+          "p1": "En 2014, la Russie a annexé la Crimée et des combats ont éclaté dans le Donbass, à l'est de l'Ukraine. Le 24 février 2022, la Russie a lancé une invasion à grande échelle. Une semaine plus tard, 141 pays ont voté à l'Assemblée générale de l'ONU pour condamner l'agression et exiger le retrait des forces russes.",
+          "p2": "Au moment où ce texte est écrit, la guerre continue. De courtes trêves se sont succédé, mais les combats n'ont pas cessé.",
+          "p3": "Chercher à comprendre une guerre, ce n'est pas l'excuser. Toutes les parties ont des peurs et des intérêts, mais ce sont les dirigeants russes qui ont choisi d'envahir l'Ukraine, et la responsabilité de ce choix leur revient."
+        },
+        "people": {
+          "title": "Celles et ceux qui la vivent",
+          "p1": "Fin novembre 2026, l'ONU avait confirmé plus de 18 000 civils tués et plus de 59 000 blessés en Ukraine. Les chiffres réels sont probablement bien plus élevés.",
+          "p2": "Des millions de personnes ont dû quitter leur foyer. D'autres vivent sous occupation, des enfants ont été emmenés en Russie, et un très grand nombre de soldats ont été tués ou blessés des deux côtés. Toute discussion sur la paix doit commencer par ces personnes."
+        },
+        "views": {
+          "title": "Ce que les gens veulent et ce qu'ils craignent",
+          "intro": "Ce ne sont que de grandes lignes. Aucun pays ne parle d'une seule voix, et décrire un point de vue ne signifie pas l'approuver.",
+          "items": {
+            "0": {
+              "title": "L'Ukraine",
+              "text": "L'Ukraine veut décider elle-même de son avenir et être à l'abri d'une nouvelle attaque. Beaucoup d'Ukrainiens craignent qu'une paix sans véritables garanties ne fasse que donner à la Russie le temps de préparer une nouvelle guerre, et qu'elle abandonne les habitants des zones occupées."
+            },
+            "1": {
+              "title": "Les dirigeants russes",
+              "text": "Le Kremlin affirme que l'élargissement de l'OTAN menace la Russie et qu'il protège les russophones. Il a aussi remis en question le fait que les Ukrainiens forment une nation à part entière. L'Ukraine et ses alliés rejettent tout cela comme motif de guerre."
+            },
+            "2": {
+              "title": "Les gens en Russie",
+              "text": "S'exprimer contre la guerre peut mener en prison, il est donc difficile de savoir ce que les gens pensent vraiment. Certains ont protesté malgré tout, et beaucoup ont quitté le pays."
+            },
+            "3": {
+              "title": "Les alliés de l'Ukraine",
+              "text": "Les alliés de l'Ukraine veulent que la guerre se termine sans montrer au monde que les frontières peuvent être modifiées par la force. Ils craignent aussi que la guerre ne s'étende, et ne sont pas toujours d'accord sur ce qu'il faut faire."
+            }
           }
+        },
+        "barriers": {
+          "title": "Comment les quatre obstacles se manifestent",
+          "items": {
+            "0": {
+              "title": "Souveraineté",
+              "text": "Pour l'Ukraine, la terre n'est pas qu'une ligne sur une carte. Ce sont des gens, des foyers et le droit d'exister en tant que pays."
+            },
+            "1": {
+              "title": "Ressources",
+              "text": "L'énergie et les céréales ont servi de moyens de pression, et la plus grande centrale nucléaire d'Europe est occupée depuis 2022."
+            },
+            "2": {
+              "title": "Compétition",
+              "text": "Quand les grandes puissances voient la guerre comme une rivalité entre elles, on oublie facilement les gens qui la vivent."
+            },
+            "3": {
+              "title": "Profiter sans payer",
+              "text": "Certains gagnent de l'argent grâce à la guerre ou en contournant les sanctions, tandis que d'autres en paient le prix."
+            }
+          }
+        },
+        "needs": {
+          "title": "Ce qu'exigerait une paix durable",
+          "intro": "Un cessez-le-feu sauverait des vies. Pour que la paix dure, il faut davantage :",
+          "items": {
+            "0": {
+              "title": "La sécurité",
+              "text": "Des garanties de sécurité assez solides pour que l'Ukraine ne soit plus attaquée."
+            },
+            "1": {
+              "title": "La liberté de choisir",
+              "text": "Les frontières ne doivent pas être modifiées par la force, et rien ne devrait être décidé sur l'Ukraine sans l'Ukraine."
+            },
+            "2": {
+              "title": "La justice",
+              "text": "Que les responsables des crimes de guerre et de la décision d'envahir rendent des comptes, et que les prisonniers et les enfants déportés puissent rentrer."
+            },
+            "3": {
+              "title": "La dignité",
+              "text": "Des droits et la sécurité pour tous, quelle que soit leur langue, et une vraie place dans les décisions pour celles et ceux qui ont le plus perdu."
+            },
+            "4": {
+              "title": "Une place pour la confiance",
+              "text": "Un avenir où la Russie, elle aussi, puisse se sentir en sécurité sans contrôler ses voisins. Cela pourrait prendre des générations. Les frontières peuvent perdre de leur importance, mais seulement quand les gens se sentent en sécurité, jamais par la force."
+            }
+          },
+          "closing": "Le travail intérieur ne peut rien remplacer de tout cela. Mais il peut nous aider à tenir ensemble deux vérités : un grand tort a été commis, et les gens de l'autre côté sont des êtres humains."
+        },
+        "sources": {
+          "title": "Sources",
+          "un": "Assemblée générale de l'ONU : résolution sur l'agression contre l'Ukraine (2022)",
+          "ohchr": "Droits de l'homme de l'ONU : protection des civils en Ukraine",
+          "icc": "Cour pénale internationale : situation en Ukraine",
+          "tribunal": "Conseil de l'Europe : Tribunal spécial pour le crime d'agression contre l'Ukraine"
         }
       }
     },
@@ -469,13 +523,7 @@
         }
       }
     },
-    "omega": {
-      "title": "La connexion de la Preuve Omega",
-      "summary": "Des recherches récentes démontrent que le système international actuel ne peut structurellement pas produire la paix, aussi bien conçus que soient les accords de paix. Le système lui-même — bâti sur la souveraineté absolue, la compétition pour les ressources et la pensée à somme nulle — rend la paix durable architecturalement impossible.",
-      "connection": "Mais de nouvelles structures nécessitent des personnes prêtes à les construire et à les accepter. On ne peut pas construire une gouvernance planétaire avec une conscience nationaliste. On ne peut pas créer des biens communs de ressources avec des mentalités de pénurie. On ne peut pas établir des cadres de coopération avec une pensée compétitive.",
-      "key": "C'est là que le travail de conscience devient essentiel : il crée les humains capables de construire et d'habiter de nouvelles structures."
-    },
-    "meaning": {
+"meaning": {
       "title": "Ce que cela signifie pour vous",
       "points": [
         "Étudiez les problèmes structurels qui empêchent la paix (voir la page Analyse)",
@@ -491,6 +539,25 @@
       "understanding": "Compréhension",
       "analysis": "Analyse",
       "action": "Passer à l'action"
+    }
+  },
+  "About": {
+    "title": "À propos de ce site",
+    "intro": "Je m'appelle Björn Kenneth Holmström et j'ai créé ce site. Il repose sur une conviction simple : la paix a besoin à la fois de meilleures structures entre nous et d'un changement dans notre façon de nous voir les uns les autres.",
+    "ai": {
+      "title": "Créé avec l'IA",
+      "p1": "Une grande partie du texte a été écrite avec l'aide de l'IA, et les traductions ont elles aussi été faites avec l'IA. Elles peuvent contenir des erreurs, et certaines choses peuvent sonner dans votre langue autrement que je ne le voulais.",
+      "p2": "Si quelque chose est faux, blessant ou mal traduit, dites-le-moi, s'il vous plaît."
+    },
+    "limits": {
+      "title": "Ce que ce site est, et ce qu'il n'est pas",
+      "p1": "C'est un lieu de réflexion. Ce n'est ni une source d'information ni un avis d'expert. Les guerres évoluent plus vite que ce site : vérifiez donc ailleurs les faits importants.",
+      "p2": "Je ne peux pas parler au nom des personnes dont les guerres sont décrites ici. Quand leurs voix disent autre chose, écoutez-les d'abord."
+    },
+    "contact": {
+      "title": "Contact",
+      "text": "Vous pouvez me joindre par la page du projet sur GitHub :",
+      "link": "M'écrire sur GitHub"
     }
   }
 }

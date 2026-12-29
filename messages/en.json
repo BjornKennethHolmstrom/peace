@@ -25,7 +25,8 @@
     "innerOuter": "Inner → Outer", 
     "analysis": "Analysis",
     "takeAction": "Take Action",
-    "discord": "Join Discord"
+    "discord": "Join Discord",
+    "about": "About"
   },
   "TakeAction": {
     "title": "Take Action",
@@ -273,7 +274,7 @@
       "sovereignty": {
         "title": "1. The Sovereignty Trap",
         "structural": "States cannot accept ambiguous territorial arrangements without seeing it as existential defeat",
-        "consciousness": "We fuse identity with land, seeing territory loss as cultural death rather than administrative change",
+        "consciousness": "We fuse identity with land, so losing territory can feel like losing ourselves. Where people's homes and freedom are at stake, the loss is real and not only a feeling",
         "structures": "Meta-sovereign frameworks, bioregional governance that transcends binary borders",
         "mindsets": "Fluid identities that can hold multiple belongings (local, regional, human, planetary)"
       },
@@ -302,42 +303,95 @@
 
     "caseStudies": {
       "ukraineConflict": {
-        "title": "Case Study: The Russia-Ukraine Conflict",
-        "description": "The ongoing conflict in Ukraine exemplifies how these barriers operate at both structural and consciousness levels. Understanding both dimensions helps us craft solutions that address root causes.",
-        "perspectives": {
-          "title": "Key Perspectives",
-          "0": {
-            "title": "Security and Stability",
-            "description": "Present in both Russian leadership and Western concerns",
-            "points": [
-              "Russia perceives NATO's expansion as a threat to its traditional sphere of influence",
-              "The West views NATO as a defensive alliance upholding democratic values"
-            ]
-          },
-          "1": {
-            "title": "Identity and Power",
-            "description": "Present in Russian and some Ukrainian narratives",
-            "points": [
-              "Russian leadership emphasizes preserving cultural and historical ties with Ukraine",
-              "Ukrainian sovereignty advocates prioritize self-determination and resistance to external control"
-            ]
-          },
-          "2": {
-            "title": "Progress and Prosperity",
-            "description": "A focus for Ukraine's reform movements and Western allies",
-            "points": [
-              "Ukraine seeks integration with Western economic and political systems to modernize and thrive",
-              "Western nations prioritize Ukraine's development as part of a stable, democratic Europe"
-            ]
-          },
-          "3": {
-            "title": "Inclusivity and Harmony",
-            "description": "Visible in grassroots peace efforts and parts of Ukrainian society",
-            "points": [
-              "Many Ukrainians and international mediators advocate for human rights and cultural diversity",
-              "Grassroots organizations strive to rebuild trust between divided communities"
-            ]
+        "title": "Case Study: Russia's War Against Ukraine",
+        "updated": "Last updated: December 2026",
+        "what": {
+          "title": "What Happened",
+          "p1": "In 2014 Russia annexed Crimea, and fighting began in the Donbas region of eastern Ukraine. On 24 February 2022 Russia launched a full-scale invasion. A week later, 141 countries in the UN General Assembly voted to condemn the aggression and to demand that Russia withdraw its forces.",
+          "p2": "As this is written, the war goes on. Short truces have come and gone, but the fighting has not stopped.",
+          "p3": "Trying to understand a war is not the same as excusing it. Everyone involved has fears and interests, but it was Russia's leaders who chose to invade, and the responsibility for that choice is theirs."
+        },
+        "people": {
+          "title": "The People Living Through It",
+          "p1": "By the end of November 2026, the UN had verified more than 18,000 civilians killed and more than 59,000 injured in Ukraine. The real numbers are probably much higher.",
+          "p2": "Millions of people have had to leave their homes. Others live under occupation, children have been taken to Russia, and a great many soldiers have been killed or wounded on both sides. Any talk of peace has to begin with them."
+        },
+        "views": {
+          "title": "What People Want and Fear",
+          "intro": "These are only broad outlines. No country speaks with one voice, and describing a view is not the same as agreeing with it.",
+          "items": {
+            "0": {
+              "title": "Ukraine",
+              "text": "Ukraine wants to decide its own future and to be safe from another attack. Many Ukrainians fear that a peace without real guarantees would only give Russia time to prepare a new war, and would abandon the people in occupied areas."
+            },
+            "1": {
+              "title": "Russia's leadership",
+              "text": "The Kremlin says that NATO's growth threatens Russia and that it is protecting Russian speakers. It has also questioned whether Ukrainians are a nation of their own. Ukraine and its allies reject all of this as grounds for war."
+            },
+            "2": {
+              "title": "People in Russia",
+              "text": "Speaking out against the war can lead to prison, so it is hard to know what people really think. Some have protested anyway, and many have left the country."
+            },
+            "3": {
+              "title": "Ukraine's allies",
+              "text": "Ukraine's allies want the war to end without showing the world that borders can be changed by force. They also fear that the war could spread, and they do not always agree on what to do."
+            }
           }
+        },
+        "barriers": {
+          "title": "How the Four Barriers Show Up",
+          "items": {
+            "0": {
+              "title": "Sovereignty",
+              "text": "For Ukraine, land is not just a line on a map. It is people, homes and the right to exist as a country."
+            },
+            "1": {
+              "title": "Resources",
+              "text": "Energy and grain have been used as means of pressure, and Europe's largest nuclear power plant has been occupied since 2022."
+            },
+            "2": {
+              "title": "Competition",
+              "text": "When great powers see the war as a contest with each other, the people living in it are easily forgotten."
+            },
+            "3": {
+              "title": "Free-riding",
+              "text": "Some make money from the war or from getting around sanctions, while others pay the price."
+            }
+          }
+        },
+        "needs": {
+          "title": "What a Lasting Peace Would Need",
+          "intro": "A ceasefire would save lives. For peace to last, more is needed:",
+          "items": {
+            "0": {
+              "title": "Safety",
+              "text": "Security guarantees strong enough to keep Ukraine from being attacked again."
+            },
+            "1": {
+              "title": "Freedom to choose",
+              "text": "Borders must not be changed by force, and nothing about Ukraine should be decided without Ukraine."
+            },
+            "2": {
+              "title": "Justice",
+              "text": "Accountability for war crimes and for the decision to invade, and the return of prisoners and deported children."
+            },
+            "3": {
+              "title": "Dignity",
+              "text": "Rights and safety for everyone, whatever language they speak, and a real say for those who have lost the most."
+            },
+            "4": {
+              "title": "Room for trust",
+              "text": "A future in which Russia, too, can feel secure without controlling its neighbours. This may take generations. Borders can come to matter less, but only when people feel safe, never through force."
+            }
+          },
+          "closing": "Inner work cannot replace any of this. But it can help us hold two truths at once: that a great wrong has been done, and that the people on the other side are human beings."
+        },
+        "sources": {
+          "title": "Sources",
+          "un": "UN General Assembly: resolution on the aggression against Ukraine (2022)",
+          "ohchr": "UN Human Rights: protection of civilians in Ukraine",
+          "icc": "International Criminal Court: situation in Ukraine",
+          "tribunal": "Council of Europe: Special Tribunal for the Crime of Aggression against Ukraine"
         }
       }
     },
@@ -478,13 +532,6 @@
       }
     },
     
-    "omega": {
-      "title": "The Omega Proof Connection",
-      "summary": "Recent research demonstrates that the current international system structurally cannot produce peace, no matter how well-designed the peace agreements are. The system itself—built on absolute sovereignty, resource competition, and zero-sum thinking—makes lasting peace architecturally impossible.",
-      "connection": "But new structures require people willing to build and accept them. You can't build planetary governance with nationalist consciousness. You can't create resource commons with scarcity mindsets. You can't establish cooperation frameworks with competitive thinking.",
-      "key": "This is where consciousness work becomes essential: it creates the humans capable of building and inhabiting new structures."
-    },
-    
     "meaning": {
       "title": "What This Means for You",
       "points": [
@@ -502,6 +549,25 @@
       "understanding": "Understanding",
       "analysis": "Analysis",
       "action": "Take Action"
+    }
+  },
+  "About": {
+    "title": "About This Site",
+    "intro": "My name is Björn Kenneth Holmström, and I made this site. It rests on a simple belief: that peace needs both better structures between us and a change in how we see one another.",
+    "ai": {
+      "title": "Made with AI",
+      "p1": "Much of the text was written with the help of AI, and the translations were made with AI too. They may contain mistakes, and some things may sound different in your language than I meant them to.",
+      "p2": "If something is wrong, hurtful or badly translated, please tell me."
+    },
+    "limits": {
+      "title": "What This Site Is, and Isn't",
+      "p1": "This is a place for reflection. It is not a news source or expert advice. Wars change faster than this site does, so please check important facts elsewhere.",
+      "p2": "I cannot speak for the people whose wars are described here. Where their voices say something else, listen to them first."
+    },
+    "contact": {
+      "title": "Contact",
+      "text": "You can reach me through the project's page on GitHub:",
+      "link": "Write to me on GitHub"
     }
   }
 }

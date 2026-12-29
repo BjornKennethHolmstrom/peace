@@ -25,7 +25,8 @@
     "innerOuter": "Interior → Exterior",
     "analysis": "Análisis",
     "takeAction": "Tomar Acción",
-    "discord": "Unirse a Discord"
+    "discord": "Unirse a Discord",
+    "about": "Acerca de"
   },
   "TakeAction": {
     "title": "Tomar Acción",
@@ -270,7 +271,7 @@
       "sovereignty": {
         "title": "1. La trampa de la soberanía",
         "structural": "Los estados no pueden aceptar arreglos territoriales ambiguos sin verlo como una derrota existencial",
-        "consciousness": "Fusionamos la identidad con la tierra, viendo la pérdida de territorio como una muerte cultural en lugar de un cambio administrativo",
+        "consciousness": "Fusionamos la identidad con la tierra, de modo que perder territorio puede sentirse como perdernos a nosotros mismos. Cuando están en juego los hogares y la libertad de las personas, la pérdida es real y no solo un sentimiento",
         "structures": "Marcos metasoberanos, gobernanza biorregional que trasciende las fronteras binarias",
         "mindsets": "Identidades fluidas que pueden sostener múltiples pertenencias (local, regional, humana, planetaria)"
       },
@@ -298,42 +299,95 @@
     },
     "caseStudies": {
       "ukraineConflict": {
-        "title": "Estudio de caso: El conflicto Rusia-Ucrania",
-        "description": "El conflicto actual en Ucrania ejemplifica cómo estas barreras operan tanto a nivel estructural como de conciencia. Comprender ambas dimensiones nos ayuda a diseñar soluciones que aborden las causas fundamentales.",
-        "perspectives": {
-          "title": "Perspectivas clave",
-          "0": {
-            "title": "Seguridad y estabilidad",
-            "description": "Presente tanto en el liderazgo ruso como en las preocupaciones occidentales",
-            "points": [
-              "Rusia percibe la expansión de la OTAN como una amenaza a su esfera de influencia tradicional",
-              "Occidente ve a la OTAN como una alianza defensiva que defiende los valores democráticos"
-            ]
-          },
-          "1": {
-            "title": "Identidad y poder",
-            "description": "Presente en las narrativas rusas y algunas ucranianas",
-            "points": [
-              "El liderazgo ruso enfatiza la preservación de los lazos culturales e históricos con Ucrania",
-              "Los defensores de la soberanía ucraniana priorizan la autodeterminación y la resistencia al control externo"
-            ]
-          },
-          "2": {
-            "title": "Progreso y prosperidad",
-            "description": "Un enfoque para los movimientos de reforma de Ucrania y los aliados occidentales",
-            "points": [
-              "Ucrania busca la integración con los sistemas económicos y políticos occidentales para modernizarse y prosperar",
-              "Las naciones occidentales priorizan el desarrollo de Ucrania como parte de una Europa estable y democrática"
-            ]
-          },
-          "3": {
-            "title": "Inclusividad y armonía",
-            "description": "Visible en los esfuerzos de paz de base y partes de la sociedad ucraniana",
-            "points": [
-              "Muchos ucranianos y mediadores internacionales abogan por los derechos humanos y la diversidad cultural",
-              "Las organizaciones de base se esfuerzan por reconstruir la confianza entre comunidades divididas"
-            ]
+        "title": "Estudio de caso: La guerra de Rusia contra Ucrania",
+        "updated": "Última actualización: diciembre de 2026",
+        "what": {
+          "title": "Qué ocurrió",
+          "p1": "En 2014 Rusia se anexionó Crimea y comenzaron los combates en el Donbás, en el este de Ucrania. El 24 de febrero de 2022 Rusia lanzó una invasión a gran escala. Una semana después, 141 países votaron en la Asamblea General de la ONU para condenar la agresión y exigir que Rusia retirara sus fuerzas.",
+          "p2": "Mientras se escribe este texto, la guerra continúa. Ha habido treguas breves, pero los combates no han cesado.",
+          "p3": "Intentar entender una guerra no es lo mismo que justificarla. Todas las partes tienen miedos e intereses, pero fueron los dirigentes de Rusia quienes decidieron invadir, y la responsabilidad de esa decisión es suya."
+        },
+        "people": {
+          "title": "Las personas que la viven",
+          "p1": "Hasta finales de noviembre de 2026, la ONU había verificado más de 18.000 civiles muertos y más de 59.000 heridos en Ucrania. Las cifras reales son probablemente mucho más altas.",
+          "p2": "Millones de personas han tenido que dejar sus hogares. Otras viven bajo ocupación, hay niños que han sido llevados a Rusia, y muchísimos soldados han muerto o han resultado heridos en ambos bandos. Cualquier conversación sobre la paz tiene que empezar por estas personas."
+        },
+        "views": {
+          "title": "Lo que la gente quiere y teme",
+          "intro": "Estas son solo líneas generales. Ningún país habla con una sola voz, y describir una postura no significa compartirla.",
+          "items": {
+            "0": {
+              "title": "Ucrania",
+              "text": "Ucrania quiere decidir su propio futuro y estar a salvo de otro ataque. Muchos ucranianos temen que una paz sin garantías reales solo le daría a Rusia tiempo para preparar una nueva guerra y abandonaría a la gente de las zonas ocupadas."
+            },
+            "1": {
+              "title": "Los dirigentes de Rusia",
+              "text": "El Kremlin afirma que la ampliación de la OTAN amenaza a Rusia y que está protegiendo a los rusohablantes. También ha puesto en duda que los ucranianos sean una nación propia. Ucrania y sus aliados rechazan todo esto como motivo de guerra."
+            },
+            "2": {
+              "title": "La gente en Rusia",
+              "text": "Hablar contra la guerra puede llevar a la cárcel, por lo que es difícil saber qué piensa realmente la gente. Algunos han protestado de todos modos, y muchos han dejado el país."
+            },
+            "3": {
+              "title": "Los aliados de Ucrania",
+              "text": "Los aliados de Ucrania quieren que la guerra termine sin mostrar al mundo que las fronteras pueden cambiarse por la fuerza. También temen que la guerra se extienda, y no siempre están de acuerdo en qué hacer."
+            }
           }
+        },
+        "barriers": {
+          "title": "Cómo se manifiestan las cuatro barreras",
+          "items": {
+            "0": {
+              "title": "Soberanía",
+              "text": "Para Ucrania, la tierra no es solo una línea en un mapa. Son personas, hogares y el derecho a existir como país."
+            },
+            "1": {
+              "title": "Recursos",
+              "text": "La energía y los cereales se han usado como medio de presión, y la mayor central nuclear de Europa está ocupada desde 2022."
+            },
+            "2": {
+              "title": "Competencia",
+              "text": "Cuando las grandes potencias ven la guerra como una rivalidad entre ellas, es fácil olvidar a la gente que vive en medio de ella."
+            },
+            "3": {
+              "title": "A costa de otros",
+              "text": "Algunos ganan dinero con la guerra o eludiendo las sanciones, mientras otros pagan el precio."
+            }
+          }
+        },
+        "needs": {
+          "title": "Lo que necesitaría una paz duradera",
+          "intro": "Un alto el fuego salvaría vidas. Para que la paz dure, hace falta más:",
+          "items": {
+            "0": {
+              "title": "Seguridad",
+              "text": "Garantías de seguridad lo bastante sólidas para que Ucrania no vuelva a ser atacada."
+            },
+            "1": {
+              "title": "Libertad de elegir",
+              "text": "Las fronteras no deben cambiarse por la fuerza, y nada sobre Ucrania debería decidirse sin Ucrania."
+            },
+            "2": {
+              "title": "Justicia",
+              "text": "Rendición de cuentas por los crímenes de guerra y por la decisión de invadir, y el regreso de los prisioneros y de los niños deportados."
+            },
+            "3": {
+              "title": "Dignidad",
+              "text": "Derechos y seguridad para todos, sea cual sea el idioma que hablen, y una voz real para quienes más han perdido."
+            },
+            "4": {
+              "title": "Espacio para la confianza",
+              "text": "Un futuro en el que también Rusia pueda sentirse segura sin controlar a sus vecinos. Puede llevar generaciones. Las fronteras pueden llegar a importar menos, pero solo cuando la gente se siente segura, nunca por la fuerza."
+            }
+          },
+          "closing": "El trabajo interior no puede sustituir nada de esto. Pero puede ayudarnos a sostener dos verdades a la vez: que se ha cometido un gran mal y que las personas del otro lado son seres humanos."
+        },
+        "sources": {
+          "title": "Fuentes",
+          "un": "Asamblea General de la ONU: resolución sobre la agresión contra Ucrania (2022)",
+          "ohchr": "Derechos Humanos de la ONU: protección de los civiles en Ucrania",
+          "icc": "Corte Penal Internacional: situación en Ucrania",
+          "tribunal": "Consejo de Europa: Tribunal Especial para el Crimen de Agresión contra Ucrania"
         }
       }
     },
@@ -469,13 +523,7 @@
         }
       }
     },
-    "omega": {
-      "title": "La conexión de la Prueba Omega",
-      "summary": "Investigaciones recientes demuestran que el sistema internacional actual no puede estructuralmente producir la paz, por muy bien diseñados que estén los acuerdos de paz. El sistema en sí mismo —basado en la soberanía absoluta, la competencia por los recursos y el pensamiento de suma cero— hace que la paz duradera sea arquitectónicamente imposible.",
-      "connection": "Pero las nuevas estructuras requieren personas dispuestas a construirlas y aceptarlas. No se puede construir una gobernanza planetaria con una conciencia nacionalista. No se puede crear un procomún de recursos con mentalidades de escasez. No se pueden establecer marcos de cooperación con un pensamiento competitivo.",
-      "key": "Aquí es donde el trabajo de conciencia se vuelve esencial: crea a los seres humanos capaces de construir y habitar nuevas estructuras."
-    },
-    "meaning": {
+"meaning": {
       "title": "Lo que esto significa para usted",
       "points": [
         "Estudie los problemas estructurales que impiden la paz (ver página de Análisis)",
@@ -491,6 +539,25 @@
       "understanding": "Comprensión",
       "analysis": "Análisis",
       "action": "Tomar acción"
+    }
+  },
+  "About": {
+    "title": "Acerca de este sitio",
+    "intro": "Me llamo Björn Kenneth Holmström y he creado este sitio. Se apoya en una convicción sencilla: la paz necesita tanto mejores estructuras entre nosotros como un cambio en la forma en que nos vemos unos a otros.",
+    "ai": {
+      "title": "Hecho con IA",
+      "p1": "Gran parte del texto se escribió con la ayuda de la IA, y las traducciones también se hicieron con IA. Pueden contener errores, y algunas cosas pueden sonar en su idioma de forma distinta a lo que yo quería decir.",
+      "p2": "Si algo es incorrecto, hiriente o está mal traducido, por favor, dígamelo."
+    },
+    "limits": {
+      "title": "Lo que este sitio es y lo que no es",
+      "p1": "Este es un lugar para la reflexión. No es una fuente de noticias ni un consejo de expertos. Las guerras cambian más rápido que este sitio, así que compruebe los datos importantes en otras fuentes.",
+      "p2": "No puedo hablar por las personas cuyas guerras se describen aquí. Cuando sus voces digan otra cosa, escúchelas primero a ellas."
+    },
+    "contact": {
+      "title": "Contacto",
+      "text": "Puede ponerse en contacto conmigo a través de la página del proyecto en GitHub:",
+      "link": "Escribirme en GitHub"
     }
   }
 }
