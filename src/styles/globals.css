@@ -3,29 +3,105 @@
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  --foreground-rgb: 0, 0, 0;
-  --background-rgb: 255, 255, 255;
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-white text-ink font-sans leading-relaxed;
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply text-sea font-medium leading-snug;
+    text-wrap: balance;
+  }
+
+  h1 {
+    @apply text-4xl md:text-5xl leading-tight;
+  }
+
+  h2 {
+    @apply text-2xl;
+  }
+
+  h3 {
+    @apply text-lg;
+  }
+
+  main :is(p, li, dd) {
+    max-width: 68ch;
+  }
+
+  :focus-visible {
+    @apply outline outline-2 outline-offset-2 outline-sovereignty;
+  }
 }
 
-body {
-  color: rgb(var(--foreground-rgb));
-  background: rgb(var(--background-rgb));
-  font-feature-settings: "liga" 1;
+@layer components {
+  .button {
+    @apply inline-block px-5 py-2 rounded bg-sea text-white hover:bg-ink transition-colors;
+  }
+
+  .link {
+    @apply underline decoration-competition decoration-2 underline-offset-4 hover:text-sea;
+  }
+
+  .callout {
+    @apply bg-dawn p-6 md:p-8;
+  }
 }
 
-/* Basic focus styles for accessibility */
-:focus-visible {
-  outline: 2px solid black;
-  outline-offset: 2px;
+/* On the home page the rings turn once, until their openings line up */
+@keyframes open-ring {
+  from {
+    transform: rotate(var(--from));
+  }
 }
 
-/* Smooth scrolling for the whole page */
-html {
-  scroll-behavior: smooth;
+.ring-opening {
+  animation: open-ring 2.6s cubic-bezier(0.3, 0, 0.2, 1) backwards;
 }
 
-/* Remove default focus outline for mouse users, but keep for keyboard */
-:focus:not(:focus-visible) {
-  outline: none;
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .ring-opening {
+    animation: none;
+  }
+}
+
+@page {
+  margin: 18mm;
+}
+
+@media print {
+  html {
+    font-size: 10pt;
+  }
+
+  .callout,
+  .side {
+    border: 1px solid #999;
+  }
+
+  h2,
+  h3 {
+    break-after: avoid;
+  }
+
+  .callout,
+  .side,
+  li {
+    break-inside: avoid;
+  }
+
+  main p a[href^='http']::after,
+  main ul a[href^='http']::after {
+    content: ' (' attr(href) ')';
+  }
 }

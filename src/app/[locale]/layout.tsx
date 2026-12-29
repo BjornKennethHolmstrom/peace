@@ -1,13 +1,12 @@
-import { Inter } from 'next/font/google'
 import { notFound } from 'next/navigation'
 import { NextIntlClientProvider } from 'next-intl'
 import { getTranslations, setRequestLocale } from 'next-intl/server'
 import Header from '@/components/layout/Header'
 import Footer from '@/components/layout/Footer'
 import { locales, isValidLocale, isRtlLocale } from '@/config/i18n'
+// The font is part of the build, so nothing is loaded from other sites
+import '@fontsource-variable/rubik'
 import '@/styles/globals.css'
-
-const inter = Inter({ subsets: ['latin'] })
 
 export function generateStaticParams() {
   return locales.map((locale) => ({ locale }))
@@ -48,7 +47,7 @@ export default async function LocaleLayout({
   return (
     <html lang={locale} dir={isRtlLocale(locale) ? 'rtl' : 'ltr'}>
       <body>
-        <div className={`${inter.className} flex flex-col min-h-screen`}>
+        <div className="flex flex-col min-h-screen">
           <NextIntlClientProvider locale={locale} messages={messages}>
             <Header />
             <main className="flex-grow">

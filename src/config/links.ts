@@ -1,6 +1,9 @@
 const github = 'https://github.com/BjornKennethHolmstrom/peace';
 
+export const siteUrl = 'https://bjornkennethholmstrom.github.io/peace/';
+
 export const links = {
+  source: github,
   contact: `${github}/issues`,
   license: `${github}/blob/main/LICENSE.md`,
 };

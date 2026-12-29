@@ -4,9 +4,10 @@ import { use } from 'react';
 import Link from 'next/link';
 import { useTranslations } from 'next-intl'
 import { setRequestLocale } from 'next-intl/server'
+import Rings from '@/components/shared/Rings';
 import { discordEnabled } from '@/config/features';
 
-const cards = [
+const ways = [
   { key: 'understanding', path: 'understanding' },
   { key: 'analysis', path: 'analysis' },
   { key: 'innerOuter', path: 'inner-outer' },
@@ -20,46 +21,37 @@ export default function HomePage({ params }: { params: Promise<{ locale: string 
   const t = useTranslations('Index')
 
   return (
-    <div className="min-h-screen">
+    <>
       {/* Opening */}
-      <section className="pt-16 pb-8 px-4">
-        <div className="max-w-2xl mx-auto text-center">
-          <h1 className="text-4xl font-normal mb-8">
-            {t('title')}
-          </h1>
-          <p className="text-2xl mb-6">
-            {t('tagline')}
-          </p>
-          <p className="text-lg text-gray-600 leading-relaxed">
-            {t('text')}
-          </p>
+      <section className="bg-dawn">
+        <div className="max-w-6xl mx-auto px-4 py-12 md:py-16 grid md:grid-cols-[1.1fr_1fr] md:items-center gap-10">
+          <div>
+            <h1 className="mb-6 lg:text-6xl">{t('tagline')}</h1>
+            <p className="text-xl">{t('text')}</p>
+          </div>
+          <figure className="w-full max-w-xs md:max-w-md mx-auto text-center">
+            <Rings animated className="w-full" />
+            <figcaption className="mt-5 text-balance">
+              <Link href={`/${locale}/analysis`} className="link">{t('rings')}</Link>
+            </figcaption>
+          </figure>
         </div>
       </section>
 
       {/* Ways in */}
-      <section className="py-8 px-4">
-        <div className="max-w-4xl mx-auto grid gap-8 md:grid-cols-2">
-          {cards.map(({ key, path }) => (
-            <div
-              key={key}
-              className="flex flex-col items-center p-8 bg-white border rounded hover:border-black transition-colors text-center"
-            >
-              <h2 className="text-2xl mb-4 font-normal">
-                {t(`cards.${key}.title`)}
-              </h2>
-              <p className="text-gray-600 mb-6">
-                {t(`cards.${key}.description`)}
-              </p>
-              <Link
-                href={`/${locale}/${path}`}
-                className="mt-auto inline-block px-6 py-2 border border-black hover:bg-black hover:text-white transition-colors"
-              >
+      <ul className="max-w-6xl mx-auto px-4 pt-6">
+        {ways.map(({ key, path }) => (
+          <li key={key} className="!max-w-none border-b border-sea/20 last:border-b-0 py-8 grid md:grid-cols-[1fr_2fr] gap-x-12 gap-y-2">
+            <h2 className="text-3xl">{t(`cards.${key}.title`)}</h2>
+            <div>
+              <p className="text-lg mb-3">{t(`cards.${key}.description`)}</p>
+              <Link href={`/${locale}/${path}`} className="link">
                 {t(`cards.${key}.button`)}
               </Link>
             </div>
-          ))}
-        </div>
-      </section>
-    </div>
+          </li>
+        ))}
+      </ul>
+    </>
   );
 }

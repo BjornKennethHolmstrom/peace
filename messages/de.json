@@ -1,6 +1,6 @@
 {
   "Index": {
-    "title": "Frieden",
+    "rings": "Vier Barrieren stehen dem Frieden im Weg. Jede hat eine Öffnung.",
     "tagline": "Eine Welt ohne Krieg ist möglich",
     "text": "Frieden verlangt nicht, dass wir alle gleich werden oder Unrecht hinnehmen. Er verlangt, dass wir die Bedingungen verändern, unter denen Gewalt notwendig erscheint, und dass wir einander weiter als Menschen sehen, auch über tiefe Unterschiede hinweg.",
     "cards": {
@@ -12,7 +12,7 @@
       "analysis": {
         "title": "Analyse",
         "description": "Was Kriege am Leben hält und was helfen könnte, sie zu beenden",
-        "button": "Genauer Hinsehen"
+        "button": "Genauer hinsehen"
       },
       "innerOuter": {
         "title": "Innen ↔ Außen",
@@ -22,26 +22,28 @@
       "discord": {
         "title": "Zusammenarbeiten",
         "description": "Schließen Sie sich anderen an, die aktiv an der Beendigung bewaffneter Konflikte arbeiten",
-        "button": "Discord Beitreten"
+        "button": "Discord beitreten"
       },
       "action": {
-        "title": "Aktiv Werden",
+        "title": "Aktiv werden",
         "description": "Direkte Schritte, die Sie zur Beendigung von Konflikten unternehmen können",
-        "button": "Jetzt Handeln"
+        "button": "Jetzt handeln"
       }
     }
   },
   "Navigation": {
+    "menu": "Menü",
+    "language": "Sprache",
     "message": "Gemeinsam können wir die bewaffneten Konflikte der Welt beenden",
     "understanding": "Verstehen",
     "innerOuter": "Innen ↔ Außen",
     "analysis": "Analyse",
-    "takeAction": "Aktiv Werden",
-    "discord": "Discord Beitreten",
+    "takeAction": "Aktiv werden",
+    "discord": "Discord beitreten",
     "about": "Über"
   },
   "TakeAction": {
-    "title": "Aktiv Werden",
+    "title": "Aktiv werden",
     "description": "Direkte Schritte zur Beendigung bewaffneter Konflikte",
     "readMore": "Mehr erfahren",
     "sections": {
@@ -60,7 +62,7 @@
     }
   },
   "DirectActions": {
-    "title": "Aktiv Werden",
+    "title": "Aktiv werden",
     "intro": "Niemand kann einen Krieg allein beenden, aber das muss auch niemand. Sie müssen weder diplomatisch noch aktivistisch tätig sein. Wählen Sie, was Ihnen sinnvoll und möglich erscheint.",
     "safety": {
       "title": "Ihre Sicherheit geht vor",
@@ -159,13 +161,13 @@
     "checked": "Links zuletzt geprüft: {date}.",
     "report": "<report>Melden Sie mir einen defekten Link oder eine lokale Gruppe, die ich kennen sollte.</report>",
     "discord": {
-      "title": "Zusammen Arbeiten",
+      "title": "Zusammen arbeiten",
       "description": "Schließen Sie sich anderen an, die aktiv an der Beendigung bewaffneter Konflikte arbeiten. Koordinieren Sie Aktionen und teilen Sie Ressourcen.",
-      "button": "Discord-Server Beitreten"
+      "button": "Discord-Server beitreten"
     }
   },
   "Understanding": {
-    "title": "Konflikte und Frieden Verstehen",
+    "title": "Konflikte und Frieden verstehen",
     "description": "Klares Verständnis führt zu effektivem Handeln. Erfahren Sie, warum wir Frieden brauchen, die Dynamik von Konflikten und Wege zum Frieden.",
     "inner": {
       "title": "Die innere Dimension",
@@ -201,7 +203,7 @@
       }
     },
     "why": {
-      "title": "Warum Frieden Wichtig Ist",
+      "title": "Warum Frieden wichtig ist",
       "human": {
         "title": "Menschliche Kosten",
         "description": "Bewaffnete Konflikte verursachen immenses menschliches Leid und zerstören Gemeinschaften. Jeder Mensch verdient es, ohne Angst vor Gewalt zu leben."
@@ -222,11 +224,11 @@
         "description": "Konflikte bestehen oft aufgrund von Missverständnissen und mangelnder Kommunikation. Die Erkennung gemeinsamer menschlicher Bedürfnisse und Bestrebungen eröffnet Wege zur Lösung."
       },
       "needs": {
-        "title": "Grundlegende Menschliche Bedürfnisse",
+        "title": "Grundlegende menschliche Bedürfnisse",
         "description": "Alle Menschen benötigen Sicherheit, Würde und Chancen. Das Verständnis dieser gemeinsamen Bedürfnisse hilft, Lösungen zu finden, die allen zugute kommen."
       },
       "cooperation": {
-        "title": "Kooperation Statt Wettbewerb",
+        "title": "Kooperation statt Wettbewerb",
         "description": "Frieden entsteht, wenn wir vom Wettbewerb um Ressourcen zur Zusammenarbeit bei der Lösung gemeinsamer Herausforderungen übergehen."
       }
     },
@@ -252,7 +254,7 @@
       }
     },
     "action": {
-      "title": "Zum Handeln Übergehen",
+      "title": "Zum Handeln übergehen",
       "description": "Verständnis ist wichtig, muss aber zu Handeln führen. Nutzen Sie Ihr Wissen, um effektive Friedensinitiativen und Konfliktlösung zu unterstützen.",
       "conclusion": "Schließen Sie sich anderen an, um auf der Grundlage gemeinsamen Verständnisses konkrete Lösungen zu erarbeiten."
     }
@@ -639,6 +641,7 @@
     }
   },
   "Footer": {
+    "source": "Quellcode",
     "free": "Frei zum Kopieren, Teilen und Verändern",
     "sister": "Schwesterseite: faith for peace"
   }

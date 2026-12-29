@@ -1,23 +1,11 @@
-// src/app/[locale]/inner-outer/page.tsx
 import { use } from 'react';
 import { useTranslations } from 'next-intl';
 import { setRequestLocale } from 'next-intl/server';
 import Link from 'next/link';
+import OuterInner from '@/components/shared/OuterInner';
+import PageIntro from '@/components/shared/PageIntro';
+import Section from '@/components/shared/Section';
 import { pageMetadata } from '@/lib/metadata';
-
-export function generateStaticParams() {
-  return [
-    { locale: 'en' },
-    { locale: 'ar' },
-    { locale: 'he' },
-    { locale: 'zh' },
-    { locale: 'ru' },
-    { locale: 'es' },
-    { locale: 'fr' },
-    { locale: 'uk' },
-    { locale: 'de' }
-  ];
-}
 
 export const generateMetadata = pageMetadata('InnerOuter.title', 'InnerOuter.subtitle');
 
@@ -26,117 +14,60 @@ export default function InnerOuterPage({ params }: { params: Promise<{ locale: s
   setRequestLocale(locale);
   const t = useTranslations('InnerOuter');
 
+  const items = (keys: string[]) => (
+    <div className="space-y-6">
+      {keys.map((key) => (
+        <div key={key}>
+          <h3 className="mb-1">{t(`${key}.title`)}</h3>
+          <p>{t(`${key}.description`)}</p>
+        </div>
+      ))}
+    </div>
+  );
+
   return (
-    <div className="min-h-screen py-12 px-4">
-      <div className="max-w-3xl mx-auto">
-        {/* Hero Section */}
-        <section className="mb-12">
-          <h1 className="text-3xl mb-6">{t('title')}</h1>
-          <p className="text-lg text-gray-600 mb-4">
-            {t('subtitle')}
-          </p>
-        </section>
+    <div className="max-w-6xl mx-auto px-4 py-10">
+      <PageIntro title={t('title')} text={t('subtitle')} />
 
-        {/* Personal-Political Connection */}
-        <section className="mb-12">
-          <h2 className="text-2xl mb-6">{t('connection.title')}</h2>
-          
-          <div className="space-y-6">
-            <div className="border-s-4 border-black ps-6">
-              <p className="text-gray-700 mb-2">{t('connection.consciousness.individual')}</p>
-              <p className="text-center text-2xl my-4">↕</p>
-              <p className="text-gray-700">{t('connection.consciousness.political')}</p>
-            </div>
+      <Section title={t('connection.title')}>
+        <div className="space-y-6">
+          {[
+            { key: 'consciousness', outer: 'political', inner: 'individual' },
+            { key: 'practice', outer: 'political', inner: 'personal' },
+            { key: 'resource', outer: 'outer', inner: 'inner' },
+          ].map(({ key, outer, inner }) => (
+            <OuterInner
+              key={key}
+              outer={{ text: t(`connection.${key}.${outer}`) }}
+              inner={{ text: t(`connection.${key}.${inner}`) }}
+            />
+          ))}
+        </div>
+      </Section>
 
-            <div className="border-s-4 border-black ps-6">
-              <p className="text-gray-700 mb-2">{t('connection.practice.personal')}</p>
-              <p className="text-center text-2xl my-4">↕</p>
-              <p className="text-gray-700">{t('connection.practice.political')}</p>
-            </div>
+      <Section title={t('practical.title')}>{items([0, 1, 2, 3].map((index) => `practical.steps.${index}`))}</Section>
 
-            <div className="border-s-4 border-black ps-6">
-              <p className="text-gray-700 mb-2">{t('connection.resource.inner')}</p>
-              <p className="text-center text-2xl my-4">↕</p>
-              <p className="text-gray-700">{t('connection.resource.outer')}</p>
-            </div>
-          </div>
-        </section>
+      <Section title={t('historical.title')}>
+        {items(['abolition', 'suffrage', 'environmental'].map((key) => `historical.examples.${key}`))}
+      </Section>
 
-        {/* Practical Integration */}
-        <section className="mb-12">
-          <h2 className="text-2xl mb-6">{t('practical.title')}</h2>
-          
-          <div className="space-y-6">
-            {[0, 1, 2, 3].map((index) => (
-              <div key={index} className="p-6 border rounded">
-                <h3 className="text-xl font-medium mb-3">
-                  {t(`practical.steps.${index}.title`)}
-                </h3>
-                <p className="text-gray-600">
-                  {t(`practical.steps.${index}.description`)}
-                </p>
-              </div>
-            ))}
-          </div>
-        </section>
+      <Section title={t('meaning.title')}>
+        <ul className="list-disc ps-5 space-y-2">
+          {[0, 1, 2, 3, 4].map((index) => (
+            <li key={index}>{t(`meaning.points.${index}`)}</li>
+          ))}
+        </ul>
+      </Section>
 
-        {/* Historical Examples */}
-        <section className="mb-12">
-          <h2 className="text-2xl mb-6">{t('historical.title')}</h2>
-          
-          <div className="space-y-6">
-            {['abolition', 'suffrage', 'environmental'].map((example) => (
-              <div key={example} className="p-6 bg-gray-50 rounded">
-                <h3 className="text-xl font-medium mb-3">
-                  {t(`historical.examples.${example}.title`)}
-                </h3>
-                <p className="text-gray-600">
-                  {t(`historical.examples.${example}.description`)}
-                </p>
-              </div>
-            ))}
-          </div>
-        </section>
-
-        {/* What This Means for You */}
-        <section className="mb-12">
-          <h2 className="text-2xl mb-6">{t('meaning.title')}</h2>
-          <ul className="space-y-3">
-            {[0, 1, 2, 3, 4].map((index) => (
-              <li key={index} className="flex items-start">
-                <span className="text-xl me-3">•</span>
-                <span className="text-gray-600">{t(`meaning.points.${index}`)}</span>
-              </li>
-            ))}
-          </ul>
-        </section>
-
-        {/* Call to Action */}
-        <section className="bg-gray-50 p-6 rounded">
-          <h2 className="text-2xl mb-4">{t('cta.title')}</h2>
-          <p className="text-gray-600 mb-6">{t('cta.description')}</p>
-          <div className="flex flex-wrap gap-4">
-            <Link 
-              href={`/${locale}/understanding`}
-              className="px-6 py-2 border border-black hover:bg-black hover:text-white transition-colors"
-            >
-              {t('cta.understanding')}
-            </Link>
-            <Link 
-              href={`/${locale}/analysis`}
-              className="px-6 py-2 border border-black hover:bg-black hover:text-white transition-colors"
-            >
-              {t('cta.analysis')}
-            </Link>
-            <Link 
-              href={`/${locale}/take-action`}
-              className="px-6 py-2 bg-black text-white hover:bg-gray-800 transition-colors"
-            >
-              {t('cta.action')}
-            </Link>
-          </div>
-        </section>
-      </div>
+      <section className="callout mt-14">
+        <h2 className="mb-3">{t('cta.title')}</h2>
+        <p className="mb-6">{t('cta.description')}</p>
+        <div className="flex flex-wrap items-center gap-x-6 gap-y-3 print:hidden">
+          <Link href={`/${locale}/take-action`} className="button">{t('cta.action')}</Link>
+          <Link href={`/${locale}/understanding`} className="link">{t('cta.understanding')}</Link>
+          <Link href={`/${locale}/analysis`} className="link">{t('cta.analysis')}</Link>
+        </div>
+      </section>
     </div>
   );
 }

@@ -1,66 +1,60 @@
 // src/components/layout/Header.tsx
 
 'use client'
+import { useState } from 'react';
 import Link from 'next/link'
-import { useTranslations } from 'next-intl';
-import { useParams } from 'next/navigation';
+import { useLocale, useTranslations } from 'next-intl';
 import { discordEnabled } from '@/config/features';
 import LanguageSwitcher from '@/components/shared/LanguageSwitcher';
 
+const pages = [
+  { key: 'understanding', path: 'understanding' },
+  { key: 'innerOuter', path: 'inner-outer' },
+  { key: 'analysis', path: 'analysis' },
+  { key: 'takeAction', path: 'take-action' },
+  { key: 'about', path: 'about' },
+  ...(discordEnabled ? [{ key: 'discord', path: 'discord' }] : []),
+];
+
 export default function Header() {
   const t = useTranslations('Navigation');
-  const params = useParams();
-  const locale = params.locale;
+  const locale = useLocale();
+  const [open, setOpen] = useState(false);
 
   return (
-    <>
-      <header className="w-full py-4 bg-white border-b">
-        <div className="container mx-auto px-4">
-          <div className="flex flex-wrap items-center justify-between gap-x-8 gap-y-3">
-            <div className="flex items-center">
-              <Link href={`/${locale}`} className="text-2xl">
-                peace
-              </Link>
-              <p className="text-sm text-gray-600 ms-8 hidden md:block">
-                {t('message')}
-              </p>
-            </div>
-            <div className="flex flex-wrap items-center gap-x-6 gap-y-2">
-              <Link href={`/${locale}/understanding`} className="hover:text-gray-600">
-                {t('understanding')}
-              </Link>
-              <Link href={`/${locale}/inner-outer`} className="hover:text-gray-600">
-                {t('innerOuter')}
-              </Link>
-              <Link href={`/${locale}/analysis`} className="hover:text-gray-600">
-                {t('analysis')}
-              </Link>
-              <Link href={`/${locale}/take-action`} className="hover:text-gray-600">
-                {t('takeAction')}
-              </Link>
-              <Link href={`/${locale}/about`} className="hover:text-gray-600">
-                {t('about')}
-              </Link>
-              {discordEnabled && (
-                <Link 
-                  href={`/${locale}/discord`}
-                  className="px-4 py-1 border border-black hover:bg-black hover:text-white transition-colors"
-                >
-                  {t('discord')}
-                </Link>
-              )}
-              <LanguageSwitcher />
-            </div>
-          </div>
-        </div>
-      </header>
-      <div className="w-full bg-gray-50 md:hidden">
-        <div className="container mx-auto px-4 py-3">
-          <p className="text-sm text-gray-600 text-center">
-            {t('message')}
-          </p>
-        </div>
+    <header className="print:hidden">
+      <div className="max-w-6xl mx-auto px-4 py-4 flex flex-wrap items-center justify-between gap-x-6 gap-y-3">
+        <Link href={`/${locale}`} dir="ltr" onClick={() => setOpen(false)} className="flex items-center gap-2 text-2xl font-medium text-sea">
+          <svg viewBox="0 0 100 100" aria-hidden="true" className="w-8 h-8">
+            <circle cx="50" cy="50" r="48" className="fill-sea" />
+            <path
+              d="M50 75C50 75 25 55 25 40C25 32 31 25 40 25C45 25 48 28 50 32C52 28 55 25 60 25C69 25 75 32 75 40C75 55 50 75 50 75Z"
+              className="fill-white"
+            />
+          </svg>
+          peace
+        </Link>
+        <button
+          type="button"
+          aria-expanded={open}
+          aria-controls="main-menu"
+          onClick={() => setOpen(!open)}
+          className="lg:hidden px-3 py-1 border border-sea rounded"
+        >
+          {t('menu')}
+        </button>
+        <nav
+          id="main-menu"
+          className={`${open ? 'flex' : 'hidden'} w-full flex-col gap-3 pb-2 lg:flex lg:w-auto lg:flex-row lg:items-center lg:gap-6 lg:pb-0`}
+        >
+          {pages.map(({ key, path }) => (
+            <Link key={key} href={`/${locale}/${path}`} onClick={() => setOpen(false)} className="hover:underline underline-offset-4">
+              {t(key)}
+            </Link>
+          ))}
+          <LanguageSwitcher />
+        </nav>
       </div>
-    </>
+    </header>
   );
 }

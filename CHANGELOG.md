@@ -2,6 +2,15 @@
 
 All notable changes to the peace project will be documented in this file.
 
+## [0.3.0] - 2026-12-29
+
+### Changed
+- New visual design: four rings around the heart, one for each barrier to peace, and structures and mindsets side by side
+- Rubik as the typeface, with Latin, Cyrillic, Arabic and Hebrew letters, included in the build instead of fetched from Google
+
+### Added
+- Menu button on small screens, language names in their own scripts, and a print layout
+
 ## [0.2.0] - 2026-12-29
 
 ### Added

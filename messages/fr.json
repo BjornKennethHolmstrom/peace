@@ -1,6 +1,6 @@
 {
   "Index": {
-    "title": "paix",
+    "rings": "Quatre obstacles se dressent sur le chemin de la paix. Chacun a une ouverture.",
     "tagline": "Un monde sans guerre est possible",
     "text": "La paix ne nous demande pas de devenir tous pareils ni d'accepter l'injustice. Elle nous demande de changer les conditions qui font paraître la violence nécessaire, et de continuer à voir en l'autre un être humain, même par-delà de profondes différences.",
     "cards": {
@@ -20,18 +20,20 @@
         "button": "Explorer"
       },
       "discord": {
-        "title": "Travailler Ensemble",
+        "title": "Travailler ensemble",
         "description": "Rejoignez d'autres personnes qui travaillent activement à mettre fin aux conflits armés",
         "button": "Rejoindre Discord"
       },
       "action": {
         "title": "Agir",
         "description": "Actions directes que vous pouvez entreprendre pour aider à mettre fin aux conflits",
-        "button": "Agir Maintenant"
+        "button": "Agir maintenant"
       }
     }
   },
   "Navigation": {
+    "menu": "Menu",
+    "language": "Langue",
     "message": "Ensemble, nous pouvons mettre fin aux conflits armés dans le monde",
     "understanding": "Comprendre",
     "innerOuter": "Intérieur ↔ Extérieur",
@@ -46,15 +48,15 @@
     "readMore": "En savoir plus",
     "sections": {
       "inner": {
-        "title": "Compréhension Personnelle",
+        "title": "Compréhension personnelle",
         "description": "Comment la clarté de pensée et la compréhension mènent à un travail de paix efficace"
       },
       "external": {
-        "title": "Actions Directes",
+        "title": "Actions directes",
         "description": "Mesures concrètes que vous pouvez prendre pour aider à mettre fin aux conflits armés"
       },
       "join": {
-        "title": "Travailler Ensemble",
+        "title": "Travailler ensemble",
         "description": "Connectez-vous avec d'autres qui travaillent activement à mettre fin aux conflits"
       }
     }
@@ -159,13 +161,13 @@
     "checked": "Dernière vérification des liens : {date}.",
     "report": "<report>Signalez-moi un lien rompu ou un groupe local que je devrais connaître.</report>",
     "discord": {
-      "title": "Travailler Ensemble",
+      "title": "Travailler ensemble",
       "description": "Rejoignez d'autres personnes qui travaillent activement à mettre fin aux conflits armés. Coordonnez les actions et partagez les ressources.",
-      "button": "Rejoindre le Serveur Discord"
+      "button": "Rejoindre le serveur Discord"
     }
   },
   "Understanding": {
-    "title": "Comprendre les Conflits et la Paix",
+    "title": "Comprendre les conflits et la paix",
     "description": "Une compréhension claire mène à une action efficace. Découvrez pourquoi nous avons besoin de la paix, la dynamique des conflits et les chemins vers la paix.",
     "inner": {
       "title": "La dimension intérieure",
@@ -201,39 +203,39 @@
       }
     },
     "why": {
-      "title": "Pourquoi la Paix est Importante",
+      "title": "Pourquoi la paix est importante",
       "human": {
-        "title": "Coût Humain",
+        "title": "Coût humain",
         "description": "Les conflits armés causent d'immenses souffrances humaines et détruisent les communautés. Chacun mérite de vivre sans peur de la violence."
       },
       "resources": {
-        "title": "Meilleure Utilisation des Ressources",
+        "title": "Meilleure utilisation des ressources",
         "description": "Les ressources actuellement utilisées pour les conflits pourraient soutenir l'éducation, la santé, la recherche scientifique et la résolution des défis mondiaux."
       },
       "collaboration": {
-        "title": "Travailler Ensemble",
+        "title": "Travailler ensemble",
         "description": "L'humanité fait face à des défis qui nécessitent une coopération mondiale. Du changement climatique à l'exploration spatiale, notre avenir dépend de notre collaboration."
       }
     },
     "concepts": {
-      "title": "Concepts Clés",
+      "title": "Concepts clés",
       "mutual": {
-        "title": "Compréhension Mutuelle",
+        "title": "Compréhension mutuelle",
         "description": "Les conflits persistent souvent en raison d'incompréhensions et d'un manque de communication. Reconnaître les besoins et aspirations humains communs ouvre des voies vers la résolution."
       },
       "needs": {
-        "title": "Besoins Humains Fondamentaux",
+        "title": "Besoins humains fondamentaux",
         "description": "Tous les êtres humains ont besoin de sécurité, de dignité et d'opportunités. Comprendre ces besoins communs aide à identifier des solutions bénéfiques pour tous."
       },
       "cooperation": {
-        "title": "Coopération Plutôt que Compétition",
+        "title": "Coopération plutôt que compétition",
         "description": "La paix émerge lorsque nous passons de la compétition pour les ressources à la coopération dans la résolution des défis communs."
       }
     },
     "practical": {
-      "title": "Compréhension Pratique",
+      "title": "Compréhension pratique",
       "research": {
-        "title": "Recherche et Information",
+        "title": "Recherche et information",
         "description": "Comprendre les conflits nécessite une recherche et une analyse minutieuses.",
         "points": {
           "sources": "Utiliser des sources fiables et des organisations de vérification des faits",
@@ -242,7 +244,7 @@
         }
       },
       "analysis": {
-        "title": "Analyse et Perspicacité",
+        "title": "Analyse et perspicacité",
         "description": "Décomposer des situations complexes en parties gérables.",
         "points": {
           "factors": "Identifier les facteurs clés qui alimentent le conflit",
@@ -252,7 +254,7 @@
       }
     },
     "action": {
-      "title": "Passer à l'Action",
+      "title": "Passer à l'action",
       "description": "La compréhension est essentielle mais doit mener à l'action. Utilisez vos connaissances pour soutenir des initiatives de paix efficaces et la résolution des conflits.",
       "conclusion": "Rejoignez d'autres personnes pour travailler vers des solutions concrètes basées sur une compréhension partagée."
     }
@@ -639,6 +641,7 @@
     }
   },
   "Footer": {
+    "source": "Code source",
     "free": "Libre de copier, de partager et de modifier",
     "sister": "Site frère : faith for peace"
   }

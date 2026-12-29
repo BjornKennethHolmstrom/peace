@@ -1,9 +1,7 @@
 // src/components/analysis/CaseStudy.tsx
-'use client';
-
-import React from 'react';
 import { useTranslations } from 'next-intl';
-import Card from '@/components/ui/card';
+import Rings, { type Barrier } from '@/components/shared/Rings';
+import Section from '@/components/shared/Section';
 
 // Numbered in the order they are cited
 const sources = [
@@ -14,6 +12,8 @@ const sources = [
   { key: 'tribunal', url: 'https://www.coe.int/en/web/special-tribunal-ukraine/about' },
 ] as const;
 
+const barriers: Barrier[] = ['sovereignty', 'resources', 'competition', 'freerider'];
+
 type SourceKey = (typeof sources)[number]['key'];
 
 export const CaseStudy = () => {
@@ -23,7 +23,7 @@ export const CaseStudy = () => {
     const index = sources.findIndex((source) => source.key === key);
     return (
       <sup className="ms-1">
-        <a href={sources[index].url} aria-label={t(`sources.${key}`)} className="underline hover:text-gray-600">
+        <a href={sources[index].url} aria-label={t(`sources.${key}`)} className="link">
           [{index + 1}]
         </a>
       </sup>
@@ -31,65 +31,65 @@ export const CaseStudy = () => {
   };
 
   return (
-    <section className="mb-12">
-      <h2 className="text-2xl font-normal mb-2">{t('title')}</h2>
-      <p className="text-sm text-gray-600 mb-8">{t('updated')}</p>
-
-      <h3 className="text-xl font-normal mb-4">{t('what.title')}</h3>
+    <Section title={t('title')} note={t('updated')}>
+      <h3 className="text-xl mb-3">{t('what.title')}</h3>
       <div className="space-y-4 mb-10">
         <p>{t('what.p1')}{cite('un')}</p>
         <p>{t('what.p2')}{cite('truce')}</p>
         <p>{t('what.p3')}</p>
       </div>
 
-      <h3 className="text-xl font-normal mb-4">{t('people.title')}</h3>
+      <h3 className="text-xl mb-3">{t('people.title')}</h3>
       <div className="space-y-4 mb-10">
         <p>{t('people.p1')}{cite('ohchr')}</p>
         <p>{t('people.p2')}{cite('icc')}</p>
       </div>
 
-      <h3 className="text-xl font-normal mb-4">{t('views.title')}</h3>
+      <h3 className="text-xl mb-3">{t('views.title')}</h3>
       <p className="mb-6">{t('views.intro')}</p>
-      <div className="grid gap-6 md:grid-cols-2 mb-10">
+      <div className="grid gap-x-10 gap-y-6 sm:grid-cols-2 mb-10">
         {[0, 1, 2, 3].map((index) => (
-          <Card key={index} className="p-6">
-            <h4 className="text-lg font-medium mb-3">{t(`views.items.${index}.title`)}</h4>
-            <p className="text-gray-600">{t(`views.items.${index}.text`)}</p>
-          </Card>
+          <div key={index}>
+            <h4 className="font-medium text-sea mb-1">{t(`views.items.${index}.title`)}</h4>
+            <p>{t(`views.items.${index}.text`)}</p>
+          </div>
         ))}
       </div>
 
-      <h3 className="text-xl font-normal mb-4">{t('barriers.title')}</h3>
-      <ul className="list-disc ps-5 space-y-2 mb-10">
-        {[0, 1, 2, 3].map((index) => (
-          <li key={index}>
-            <strong>{t(`barriers.items.${index}.title`)}:</strong> {t(`barriers.items.${index}.text`)}
+      <h3 className="text-xl mb-3">{t('barriers.title')}</h3>
+      <ul className="space-y-4 mb-10">
+        {barriers.map((barrier, index) => (
+          <li key={barrier} className="flex gap-4">
+            <Rings only={barrier} className="w-10 h-10 shrink-0 mt-1" />
+            <p>
+              <strong className="font-medium">{t(`barriers.items.${index}.title`)}:</strong> {t(`barriers.items.${index}.text`)}
+            </p>
           </li>
         ))}
       </ul>
 
-      <h3 className="text-xl font-normal mb-4">{t('needs.title')}</h3>
+      <h3 className="text-xl mb-3">{t('needs.title')}</h3>
       <p className="mb-4">{t('needs.intro')}</p>
       <ul className="list-disc ps-5 space-y-2 mb-6">
         {[0, 1, 2, 3, 4].map((index) => (
           <li key={index}>
-            <strong>{t(`needs.items.${index}.title`)}:</strong> {t(`needs.items.${index}.text`)}
+            <strong className="font-medium">{t(`needs.items.${index}.title`)}:</strong> {t(`needs.items.${index}.text`)}
             {index === 2 && cite('tribunal')}
           </li>
         ))}
       </ul>
       <p className="mb-10">{t('needs.closing')}</p>
 
-      <h3 className="text-lg font-normal mb-3">{t('sources.title')}</h3>
+      <h3 className="text-xl mb-3">{t('sources.title')}</h3>
       <ol className="list-decimal ps-5 text-sm space-y-1">
         {sources.map(({ key, url }) => (
           <li key={key}>
-            <a href={url} className="underline hover:text-gray-600">
+            <a href={url} className="link">
               {t(`sources.${key}`)}
             </a>
           </li>
         ))}
       </ol>
-    </section>
+    </Section>
   );
 };

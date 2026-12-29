@@ -1,6 +1,6 @@
 {
   "Index": {
-    "title": "peace",
+    "rings": "Four barriers stand in the way of peace. Each one has an opening.",
     "tagline": "A world beyond war is possible",
     "text": "Peace does not ask us to become the same, or to accept injustice. It asks us to change the conditions that make violence seem necessary, and to keep seeing one another as human, even across deep differences.",
     "cards": {
@@ -32,6 +32,8 @@
     }
   },
   "Navigation": {
+    "menu": "Menu",
+    "language": "Language",
     "message": "Together we can end the world's armed conflicts",
     "understanding": "Understanding",
     "innerOuter": "Inner ↔ Outer", 
@@ -649,6 +651,7 @@
     }
   },
   "Footer": {
+    "source": "Source code",
     "free": "Free to copy, share and change",
     "sister": "Sister site: faith for peace"
   }

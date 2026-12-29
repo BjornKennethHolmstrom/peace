@@ -1,6 +1,7 @@
 import { use } from 'react';
 import { useTranslations } from 'next-intl';
 import { setRequestLocale } from 'next-intl/server';
+import Section from '@/components/shared/Section';
 import { faithForPeaceUrl, links } from '@/config/links';
 import { pageMetadata } from '@/lib/metadata';
 
@@ -13,14 +14,14 @@ export default function AboutPage({ params }: { params: Promise<{ locale: string
   const t = useTranslations('About');
 
   return (
-    <div className="max-w-3xl mx-auto p-6">
-      <h1 className="text-3xl font-normal mb-6">{t('title')}</h1>
-      <div className="text-lg space-y-4 mb-10">
+    <div className="max-w-6xl mx-auto px-4 py-10">
+      <div className="space-y-5 text-xl text-muted">
+        <h1>{t('title')}</h1>
         <p>{t('intro')}</p>
         <p>
           {t.rich('sister', {
             faith: (chunks) => (
-              <a href={faithForPeaceUrl(locale)} className="underline hover:text-gray-600">
+              <a href={faithForPeaceUrl(locale)} className="link">
                 {chunks}
               </a>
             ),
@@ -28,33 +29,37 @@ export default function AboutPage({ params }: { params: Promise<{ locale: string
         </p>
       </div>
 
-      <h2 className="text-2xl font-normal mb-4">{t('ai.title')}</h2>
-      <div className="space-y-4 mb-10">
-        <p>{t('ai.p1')}</p>
-        <p>{t('ai.p2')}</p>
-      </div>
+      <Section title={t('ai.title')}>
+        <div className="space-y-4">
+          <p>{t('ai.p1')}</p>
+          <p>{t('ai.p2')}</p>
+        </div>
+      </Section>
 
-      <h2 className="text-2xl font-normal mb-4">{t('limits.title')}</h2>
-      <div className="space-y-4 mb-10">
-        <p>{t('limits.p1')}</p>
-        <p>{t('limits.p2')}</p>
-      </div>
+      <Section title={t('limits.title')}>
+        <div className="space-y-4">
+          <p>{t('limits.p1')}</p>
+          <p>{t('limits.p2')}</p>
+        </div>
+      </Section>
 
-      <h2 className="text-2xl font-normal mb-4">{t('license.title')}</h2>
-      <p className="mb-10">
-        {t('license.text')}{' '}
-        <a href={links.license} className="underline hover:text-gray-600">
-          {t('license.link')}
-        </a>
-      </p>
+      <Section title={t('license.title')}>
+        <p>
+          {t('license.text')}{' '}
+          <a href={links.license} className="link">
+            {t('license.link')}
+          </a>
+        </p>
+      </Section>
 
-      <h2 className="text-2xl font-normal mb-4">{t('contact.title')}</h2>
-      <p>
-        {t('contact.text')}{' '}
-        <a href={links.contact} className="underline hover:text-gray-600">
-          {t('contact.link')}
-        </a>
-      </p>
+      <Section title={t('contact.title')}>
+        <p>
+          {t('contact.text')}{' '}
+          <a href={links.contact} className="link">
+            {t('contact.link')}
+          </a>
+        </p>
+      </Section>
     </div>
   );
 }
