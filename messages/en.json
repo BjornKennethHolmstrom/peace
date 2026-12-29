@@ -1,11 +1,23 @@
 {
   "Index": {
     "title": "peace",
+    "tagline": "A world beyond war is possible",
+    "text": "Peace does not ask us to become the same, or to accept injustice. It asks us to change the conditions that make violence seem necessary, and to keep seeing one another as human, even across deep differences.",
     "cards": {
       "understanding": {
         "title": "Understanding",
         "description": "Learn about conflict dynamics and paths to peace",
         "button": "Understand"
+      },
+      "analysis": {
+        "title": "Analysis",
+        "description": "Look at what keeps wars going, and what could help them end",
+        "button": "Look Closer"
+      },
+      "innerOuter": {
+        "title": "Inner ↔ Outer",
+        "description": "Explore how our inner lives and our institutions shape each other",
+        "button": "Explore"
       },
       "discord": {
         "title": "Work Together",
@@ -22,7 +34,7 @@
   "Navigation": {
     "message": "Together we can end the world's armed conflicts",
     "understanding": "Understanding",
-    "innerOuter": "Inner → Outer", 
+    "innerOuter": "Inner ↔ Outer", 
     "analysis": "Analysis",
     "takeAction": "Take Action",
     "discord": "Join Discord",
@@ -263,10 +275,11 @@
     
     "barriers": {
       "title": "The Four Barriers to Peace",
-      "description": "Each barrier exists both as a structural problem in how nations interact and as a pattern in how we think:",
+      "description": "Each barrier exists both as a structural problem in how nations interact and as a pattern in how we think. Behind each one there is also a need that deserves respect. Lasting peace has to meet these needs in a better way, not ask people to give them up.",
       "labels": {
         "structural": "Structural",
         "consciousness": "Consciousness",
+        "need": "The need behind it",
         "whatsNeeded": "What's needed",
         "structures": "Structures",
         "mindsets": "Mindsets"
@@ -275,28 +288,32 @@
         "title": "1. The Sovereignty Trap",
         "structural": "States cannot accept ambiguous territorial arrangements without seeing it as existential defeat",
         "consciousness": "We fuse identity with land, so losing territory can feel like losing ourselves. Where people's homes and freedom are at stake, the loss is real and not only a feeling",
-        "structures": "Meta-sovereign frameworks, bioregional governance that transcends binary borders",
+        "need": "To decide our own future and be protected from domination. Many peoples have had to fight for this, and they have good reason to guard it",
+        "structures": "Cooperation across borders that rests on free consent, with decisions made as close to people as possible",
         "mindsets": "Fluid identities that can hold multiple belongings (local, regional, human, planetary)"
       },
       "resources": {
         "title": "2. Resource Weaponization",
         "structural": "Strategic resources become weapons in competition; sharing control equals strategic defeat",
         "consciousness": "Scarcity mindset drives hoarding even when cooperation would create abundance",
-        "structures": "Commons-based governance, automated resource sharing protocols",
+        "need": "To have enough energy, food and work to get through hard times, without being at someone else's mercy",
+        "structures": "Shared resources under rules that everyone can check and trust, so that no one can be cut off",
         "mindsets": "Shift from 'mine vs yours' to 'ours to steward'; abundance through cooperation"
       },
       "competition": {
         "title": "3. Relative-Gain Competition",
         "structural": "Great powers optimize for rival disadvantage over absolute stability",
         "consciousness": "Self-worth measured through domination; others' success feels like personal loss",
-        "structures": "Absolute-gain frameworks that reward planetary contribution over power position",
+        "need": "To be safe and respected, and free to shape our own lives. When others have used their strength against us, falling behind can be truly dangerous",
+        "structures": "Agreements that make everyone safer without leaving anyone defenceless",
         "mindsets": "Security through shared prosperity, not through others' weakness"
       },
       "freerider": {
         "title": "4. Free-Rider Problem",
         "structural": "Actors profit from instability without penalty; system rewards non-cooperation",
         "consciousness": "Disconnection from collective wellbeing; 'not my problem' thinking",
-        "structures": "Anti-free-riding enforcement, transparency and consequence protocols",
+        "need": "Not to be exploited. Few people want to carry a burden that others avoid, and where there is no trust, holding back can be a way to protect ourselves",
+        "structures": "Promises that can be verified, and consequences that apply equally to everyone who breaks them",
         "mindsets": "Deep recognition of interconnection; planetary consciousness"
       }
     },
@@ -474,8 +491,8 @@
     }
   },
   "InnerOuter": {
-    "title": "From Inner Work to Outer Change",
-    "subtitle": "The structures that prevent peace mirror how we've been taught to think. Changing one without the other doesn't work.",
+    "title": "Inner and Outer Change",
+    "subtitle": "Institutions shape how we think and feel, and how we think and feel shapes our institutions. Change can begin on either side.",
     
     "connection": {
       "title": "The Personal-Political Connection",
@@ -502,7 +519,7 @@
         },
         "1": {
           "title": "2. Question the stories",
-          "description": "What if borders weren't sacred? What if resources were shared? Notice your resistance—that's the same resistance blocking systemic change at the global level."
+          "description": "What if resources were shared? What if borders mattered less because everyone was safe? If you feel resistance, ask what it is trying to protect. The answer may show what a fair change would need."
         },
         "2": {
           "title": "3. Practice at scale",
@@ -510,7 +527,7 @@
         },
         "3": {
           "title": "4. Build both",
-          "description": "Work on inner transformation AND structural reform. Meditation without action changes nothing. Action without consciousness recreates old patterns in new forms."
+          "description": "Work on inner change and on structural reform. Inner peace cannot by itself take apart violent institutions, and reform cannot by itself change how we relate to one another. Both matter, and each can support the other."
         }
       }
     },
@@ -540,7 +557,7 @@
         "Notice these same patterns operating in your own thinking and relationships",
         "Practice different ways of seeing: cooperation over competition, sufficiency over scarcity, interconnection over separation",
         "Support structural changes (new governance models, resource sharing) while doing inner work",
-        "Recognize this is both/and, not either/or—we need transformed consciousness AND transformed structures"
+        "Remember that peace does not require everyone to think alike. Good institutions can help people live side by side even when they do not trust each other"
       ]
     },
     

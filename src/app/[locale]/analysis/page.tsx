@@ -41,6 +41,10 @@ export default function AnalysisPage({ params }: { params: Promise<{ locale: str
                 <p className="text-gray-600">{t('barriers.sovereignty.consciousness')}</p>
               </div>
               <div>
+                <p className="font-medium text-gray-700 mb-2">{t('barriers.labels.need')}</p>
+                <p className="text-gray-600">{t('barriers.sovereignty.need')}</p>
+              </div>
+              <div>
                 <p className="font-medium text-gray-700 mb-2">{t('barriers.labels.whatsNeeded')}</p>
                 <ul className="list-disc ps-5 space-y-1 text-gray-600">
                   <li><strong>{t('barriers.labels.structures')}:</strong> {t('barriers.sovereignty.structures')}</li>
@@ -61,6 +65,10 @@ export default function AnalysisPage({ params }: { params: Promise<{ locale: str
               <div>
                 <p className="font-medium text-gray-700 mb-2">{t('barriers.labels.consciousness')}</p>
                 <p className="text-gray-600">{t('barriers.resources.consciousness')}</p>
+              </div>
+              <div>
+                <p className="font-medium text-gray-700 mb-2">{t('barriers.labels.need')}</p>
+                <p className="text-gray-600">{t('barriers.resources.need')}</p>
               </div>
               <div>
                 <p className="font-medium text-gray-700 mb-2">{t('barriers.labels.whatsNeeded')}</p>
@@ -85,6 +93,10 @@ export default function AnalysisPage({ params }: { params: Promise<{ locale: str
                 <p className="text-gray-600">{t('barriers.competition.consciousness')}</p>
               </div>
               <div>
+                <p className="font-medium text-gray-700 mb-2">{t('barriers.labels.need')}</p>
+                <p className="text-gray-600">{t('barriers.competition.need')}</p>
+              </div>
+              <div>
                 <p className="font-medium text-gray-700 mb-2">{t('barriers.labels.whatsNeeded')}</p>
                 <ul className="list-disc ps-5 space-y-1 text-gray-600">
                   <li><strong>{t('barriers.labels.structures')}:</strong> {t('barriers.competition.structures')}</li>
@@ -105,6 +117,10 @@ export default function AnalysisPage({ params }: { params: Promise<{ locale: str
               <div>
                 <p className="font-medium text-gray-700 mb-2">{t('barriers.labels.consciousness')}</p>
                 <p className="text-gray-600">{t('barriers.freerider.consciousness')}</p>
+              </div>
+              <div>
+                <p className="font-medium text-gray-700 mb-2">{t('barriers.labels.need')}</p>
+                <p className="text-gray-600">{t('barriers.freerider.need')}</p>
               </div>
               <div>
                 <p className="font-medium text-gray-700 mb-2">{t('barriers.labels.whatsNeeded')}</p>

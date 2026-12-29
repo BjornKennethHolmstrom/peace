@@ -1,11 +1,23 @@
 {
   "Index": {
     "title": "Frieden",
+    "tagline": "Eine Welt ohne Krieg ist möglich",
+    "text": "Frieden verlangt nicht, dass wir alle gleich werden oder Unrecht hinnehmen. Er verlangt, dass wir die Bedingungen verändern, unter denen Gewalt notwendig erscheint, und dass wir einander weiter als Menschen sehen, auch über tiefe Unterschiede hinweg.",
     "cards": {
       "understanding": {
         "title": "Verstehen",
         "description": "Lernen Sie über Konfliktdynamiken und Wege zum Frieden",
         "button": "Verstehen"
+      },
+      "analysis": {
+        "title": "Analyse",
+        "description": "Was Kriege am Leben hält und was helfen könnte, sie zu beenden",
+        "button": "Genauer Hinsehen"
+      },
+      "innerOuter": {
+        "title": "Innen ↔ Außen",
+        "description": "Wie unser Innenleben und unsere Institutionen einander prägen",
+        "button": "Erkunden"
       },
       "discord": {
         "title": "Zusammenarbeiten",
@@ -22,7 +34,7 @@
   "Navigation": {
     "message": "Gemeinsam können wir die bewaffneten Konflikte der Welt beenden",
     "understanding": "Verstehen",
-    "innerOuter": "Innen → Außen",
+    "innerOuter": "Innen ↔ Außen",
     "analysis": "Analyse",
     "takeAction": "Aktiv Werden",
     "discord": "Discord Beitreten",
@@ -260,10 +272,11 @@
     "introduction": "In einer Welt, die von Vielfalt in Kultur, Werten und Prioritäten geprägt ist, entstehen Konflikte oft, wenn unterschiedliche Perspektiven aufeinanderprallen. Dauerhafter Frieden erfordert, dass wir diese Unterschiede verstehen und respektieren, während wir auf gemeinsame Ziele hinarbeiten. Wirklicher Frieden erfordert Arbeit sowohl an den Strukturen, die wir aufbauen, als auch an den Denkweisen, die wir kultivieren.",
     "barriers": {
       "title": "Die vier Barrieren für den Frieden",
-      "description": "Jede Barriere existiert sowohl als strukturelles Problem in der Interaktion zwischen Nationen als auch als Muster in unserem Denken:",
+      "description": "Jede Barriere existiert sowohl als strukturelles Problem im Umgang der Nationen miteinander als auch als Muster in unserem Denken. Hinter jeder steht auch ein Bedürfnis, das Respekt verdient. Dauerhafter Frieden muss diese Bedürfnisse auf bessere Weise erfüllen, statt von Menschen zu verlangen, sie aufzugeben.",
       "labels": {
         "structural": "Strukturell",
         "consciousness": "Bewusstsein",
+        "need": "Das Bedürfnis dahinter",
         "whatsNeeded": "Was benötigt wird",
         "structures": "Strukturen",
         "mindsets": "Denkweisen"
@@ -272,28 +285,32 @@
         "title": "1. Die Souveränitätsfalle",
         "structural": "Staaten können keine mehrdeutigen territorialen Regelungen akzeptieren, ohne dies als existenzielle Niederlage zu sehen",
         "consciousness": "Wir verschmelzen Identität mit Land, sodass sich der Verlust von Gebiet wie ein Verlust unserer selbst anfühlen kann. Wo es um das Zuhause und die Freiheit von Menschen geht, ist der Verlust real und nicht nur ein Gefühl",
-        "structures": "Metasouveräne Rahmenbedingungen, bioregionale Governance, die binäre Grenzen überwindet",
+        "need": "Selbst über die eigene Zukunft zu entscheiden und vor Fremdherrschaft geschützt zu sein. Viele Völker mussten dafür kämpfen und haben gute Gründe, es zu verteidigen",
+        "structures": "Zusammenarbeit über Grenzen hinweg, die auf freier Zustimmung beruht, mit Entscheidungen so nah wie möglich bei den Menschen",
         "mindsets": "Fluide Identitäten, die mehrere Zugehörigkeiten (lokal, regional, menschlich, planetar) zulassen"
       },
       "resources": {
         "title": "2. Instrumentalisierung von Ressourcen",
         "structural": "Strategische Ressourcen werden im Wettbewerb zu Waffen; geteilte Kontrolle bedeutet strategische Niederlage",
         "consciousness": "Mangelmentalität treibt das Horten an, selbst wenn Kooperation Überfluss schaffen würde",
-        "structures": "Gemeingutbasierte Governance, automatisierte Protokolle zur Ressourcenteilung",
+        "need": "Genug Energie, Nahrung und Arbeit zu haben, um schwere Zeiten zu überstehen, ohne anderen ausgeliefert zu sein",
+        "structures": "Gemeinsam genutzte Ressourcen nach Regeln, die alle überprüfen und denen alle vertrauen können, damit niemand davon abgeschnitten werden kann",
         "mindsets": "Wandel von 'meins gegen deins' zu 'unseres zum Bewahren'; Überfluss durch Kooperation"
       },
       "competition": {
         "title": "3. Wettbewerb um relative Gewinne",
         "structural": "Großmächte optimieren auf den Nachteil des Rivalen statt auf absolute Stabilität",
         "consciousness": "Selbstwert wird durch Dominanz gemessen; der Erfolg anderer fühlt sich wie ein persönlicher Verlust an",
-        "structures": "Rahmenwerke für absoluten Gewinn, die planetaren Beitrag über Machtposition belohnen",
+        "need": "Sicher und geachtet zu sein und das eigene Leben frei gestalten zu können. Wenn andere ihre Stärke schon gegen uns eingesetzt haben, kann es wirklich gefährlich sein, zurückzufallen",
+        "structures": "Vereinbarungen, die alle sicherer machen, ohne jemanden schutzlos zu lassen",
         "mindsets": "Sicherheit durch gemeinsamen Wohlstand, nicht durch die Schwäche anderer"
       },
       "freerider": {
         "title": "4. Trittbrettfahrer-Problem",
         "structural": "Akteure profitieren von Instabilität ohne Strafe; das System belohnt Nicht-Kooperation",
         "consciousness": "Abkopplung vom kollektiven Wohlergehen; 'Nicht-mein-Problem'-Denken",
-        "structures": "Durchsetzung von Maßnahmen gegen Trittbrettfahren, Transparenz- und Konsequenzprotokolle",
+        "need": "Nicht ausgenutzt zu werden. Kaum jemand will eine Last tragen, der andere ausweichen, und wo Vertrauen fehlt, kann Zurückhaltung ein Selbstschutz sein",
+        "structures": "Zusagen, die sich überprüfen lassen, und Konsequenzen, die für alle gleich gelten, die sie brechen",
         "mindsets": "Tiefe Anerkennung der gegenseitigen Verbundenheit; planetares Bewusstsein"
       }
     },
@@ -469,8 +486,8 @@
     }
   },
   "InnerOuter": {
-    "title": "Von der inneren Arbeit zum äußeren Wandel",
-    "subtitle": "Die Strukturen, die Frieden verhindern, spiegeln wider, wie wir zu denken gelernt haben. Das eine ohne das andere zu ändern, funktioniert nicht.",
+    "title": "Innerer und äußerer Wandel",
+    "subtitle": "Institutionen prägen, wie wir denken und fühlen, und wie wir denken und fühlen, prägt unsere Institutionen. Wandel kann auf beiden Seiten beginnen.",
     "connection": {
       "title": "Die persönlich-politische Verbindung",
       "consciousness": {
@@ -495,7 +512,7 @@
         },
         "1": {
           "title": "2. Die Geschichten hinterfragen",
-          "description": "Was wäre, wenn Grenzen nicht heilig wären? Was wäre, wenn Ressourcen geteilt würden? Beachten Sie Ihren Widerstand – das ist derselbe Widerstand, der den systemischen Wandel auf globaler Ebene blockiert."
+          "description": "Was wäre, wenn Ressourcen geteilt würden? Was wäre, wenn Grenzen weniger wichtig wären, weil alle sicher sind? Wenn Sie Widerstand spüren, fragen Sie sich, was er schützen will. Die Antwort kann zeigen, was ein gerechter Wandel bräuchte."
         },
         "2": {
           "title": "3. Im großen Maßstab üben",
@@ -503,7 +520,7 @@
         },
         "3": {
           "title": "4. Beides aufbauen",
-          "description": "Arbeiten Sie an innerer Transformation UND struktureller Reform. Meditation ohne Handlung ändert nichts. Handlung ohne Bewusstsein erschafft alte Muster in neuen Formen neu."
+          "description": "Arbeiten Sie am inneren Wandel und an strukturellen Reformen. Innerer Frieden allein kann gewaltsame Institutionen nicht abbauen, und Reformen allein können nicht verändern, wie wir miteinander umgehen. Beides zählt, und das eine kann das andere stützen."
         }
       }
     },
@@ -531,7 +548,7 @@
         "Achten Sie darauf, wie dieselben Muster in Ihrem eigenen Denken und Ihren Beziehungen wirken",
         "Üben Sie andere Sichtweisen: Kooperation über Wettbewerb, Genügsamkeit über Mangel, Verbundenheit über Trennung",
         "Unterstützen Sie strukturelle Veränderungen (neue Governance-Modelle, Ressourcenteilung), während Sie innere Arbeit leisten",
-        "Erkennen Sie, dass dies ein Sowohl-als-auch ist, kein Entweder-oder – wir brauchen transformiertes Bewusstsein UND transformierte Strukturen"
+        "Denken Sie daran, dass Frieden nicht verlangt, dass alle gleich denken. Gute Institutionen können Menschen helfen, nebeneinander zu leben, auch wenn sie einander nicht vertrauen"
       ]
     },
     "cta": {

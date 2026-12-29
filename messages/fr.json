@@ -1,11 +1,23 @@
 {
   "Index": {
     "title": "paix",
+    "tagline": "Un monde sans guerre est possible",
+    "text": "La paix ne nous demande pas de devenir tous pareils ni d'accepter l'injustice. Elle nous demande de changer les conditions qui font paraître la violence nécessaire, et de continuer à voir en l'autre un être humain, même par-delà de profondes différences.",
     "cards": {
       "understanding": {
         "title": "Comprendre",
         "description": "Découvrez la dynamique des conflits et les chemins vers la paix",
         "button": "Comprendre"
+      },
+      "analysis": {
+        "title": "Analyse",
+        "description": "Ce qui entretient les guerres, et ce qui pourrait aider à y mettre fin",
+        "button": "Regarder de plus près"
+      },
+      "innerOuter": {
+        "title": "Intérieur ↔ Extérieur",
+        "description": "Comment notre vie intérieure et nos institutions se façonnent mutuellement",
+        "button": "Explorer"
       },
       "discord": {
         "title": "Travailler Ensemble",
@@ -22,7 +34,7 @@
   "Navigation": {
     "message": "Ensemble, nous pouvons mettre fin aux conflits armés dans le monde",
     "understanding": "Comprendre",
-    "innerOuter": "Intérieur → Extérieur",
+    "innerOuter": "Intérieur ↔ Extérieur",
     "analysis": "Analyse",
     "takeAction": "Agir",
     "discord": "Rejoindre Discord",
@@ -260,10 +272,11 @@
     "introduction": "Dans un monde marqué par la diversité des cultures, des valeurs et des priorités, des conflits surgissent souvent lorsque des perspectives divergentes s'affrontent. Une paix durable exige que nous comprenions et respections ces différences tout en travaillant vers des objectifs communs. La vraie paix nécessite de travailler à la fois sur les structures que nous construisons et sur les mentalités que nous cultivons.",
     "barriers": {
       "title": "Les quatre obstacles à la paix",
-      "description": "Chaque obstacle existe à la fois comme un problème structurel dans la façon dont les nations interagissent et comme un schéma dans notre façon de penser :",
+      "description": "Chaque obstacle existe à la fois comme un problème structurel dans la façon dont les nations interagissent et comme un schéma dans notre façon de penser. Derrière chacun d'eux, il y a aussi un besoin qui mérite le respect. Une paix durable doit mieux répondre à ces besoins, et non demander aux gens d'y renoncer.",
       "labels": {
         "structural": "Structurel",
         "consciousness": "Conscience",
+        "need": "Le besoin qui se cache derrière",
         "whatsNeeded": "Ce qui est nécessaire",
         "structures": "Structures",
         "mindsets": "Mentalités"
@@ -272,28 +285,32 @@
         "title": "1. Le piège de la souveraineté",
         "structural": "Les États ne peuvent accepter des arrangements territoriaux ambigus sans y voir une défaite existentielle",
         "consciousness": "Nous fusionnons l'identité avec la terre, si bien que perdre un territoire peut donner l'impression de se perdre soi-même. Là où il s'agit du foyer et de la liberté des gens, cette perte est réelle et n'est pas seulement un sentiment",
-        "structures": "Cadres méta-souverains, gouvernance biorégionale qui transcende les frontières binaires",
+        "need": "Décider de notre propre avenir et être protégés de la domination. Beaucoup de peuples ont dû se battre pour cela, et ils ont de bonnes raisons d'y veiller",
+        "structures": "Une coopération transfrontalière fondée sur le libre consentement, avec des décisions prises au plus près des gens",
         "mindsets": "Identités fluides pouvant contenir de multiples appartenances (locale, régionale, humaine, planétaire)"
       },
       "resources": {
         "title": "2. L'instrumentalisation des ressources",
         "structural": "Les ressources stratégiques deviennent des armes dans la compétition ; le partage du contrôle équivaut à une défaite stratégique",
         "consciousness": "La mentalité de pénurie pousse à la thésaurisation même lorsque la coopération créerait de l'abondance",
-        "structures": "Gouvernance basée sur les biens communs, protocoles automatisés de partage des ressources",
+        "need": "Avoir assez d'énergie, de nourriture et de travail pour traverser les temps difficiles, sans être à la merci d'autrui",
+        "structures": "Des ressources partagées selon des règles que chacun peut vérifier et auxquelles il peut se fier, afin que personne ne puisse en être privé",
         "mindsets": "Passer de 'le mien contre le tien' à 'le nôtre à gérer' ; l'abondance par la coopération"
       },
       "competition": {
         "title": "3. La compétition à gains relatifs",
         "structural": "Les grandes puissances optimisent pour désavantager leurs rivaux plutôt que pour la stabilité absolue",
         "consciousness": "L'estime de soi est mesurée par la domination ; le succès des autres est ressenti comme une perte personnelle",
-        "structures": "Cadres à gains absolus qui récompensent la contribution planétaire plutôt que la position de pouvoir",
+        "need": "Être en sécurité, être respectés et libres de façonner notre propre vie. Quand d'autres ont déjà utilisé leur force contre nous, prendre du retard peut être vraiment dangereux",
+        "structures": "Des accords qui renforcent la sécurité de tous sans laisser personne sans défense",
         "mindsets": "La sécurité par la prospérité partagée, non par la faiblesse des autres"
       },
       "freerider": {
         "title": "4. Le problème du passager clandestin",
         "structural": "Les acteurs profitent de l'instabilité sans pénalité ; le système récompense la non-coopération",
         "consciousness": "Déconnexion du bien-être collectif ; mentalité du 'ce n'est pas mon problème'",
-        "structures": "Application de mesures anti-passager clandestin, protocoles de transparence et de conséquences",
+        "need": "Ne pas être exploités. Peu de gens veulent porter un fardeau que d'autres évitent, et là où la confiance manque, rester en retrait peut être une façon de se protéger",
+        "structures": "Des promesses vérifiables, et des conséquences égales pour tous ceux qui les rompent",
         "mindsets": "Reconnaissance profonde de l'interconnexion ; conscience planétaire"
       }
     },
@@ -469,8 +486,8 @@
     }
   },
   "InnerOuter": {
-    "title": "Du travail intérieur au changement extérieur",
-    "subtitle": "Les structures qui empêchent la paix reflètent la façon dont on nous a appris à penser. Changer l'un sans l'autre ne fonctionne pas.",
+    "title": "Changement intérieur et extérieur",
+    "subtitle": "Les institutions façonnent notre manière de penser et de ressentir, et notre manière de penser et de ressentir façonne nos institutions. Le changement peut commencer d'un côté comme de l'autre.",
     "connection": {
       "title": "La connexion personnel-politique",
       "consciousness": {
@@ -495,7 +512,7 @@
         },
         "1": {
           "title": "2. Questionnez les histoires",
-          "description": "Et si les frontières n'étaient pas sacrées ? Et si les ressources étaient partagées ? Remarquez votre résistance — c'est la même résistance qui bloque le changement systémique au niveau mondial."
+          "description": "Et si les ressources étaient partagées ? Et si les frontières comptaient moins parce que tout le monde était en sécurité ? Si vous sentez une résistance, demandez-vous ce qu'elle cherche à protéger. La réponse peut montrer ce qu'exigerait un changement juste."
         },
         "2": {
           "title": "3. Pratiquez à l'échelle",
@@ -503,7 +520,7 @@
         },
         "3": {
           "title": "4. Construisez les deux",
-          "description": "Travaillez sur la transformation intérieure ET la réforme structurelle. La méditation sans action ne change rien. L'action sans conscience recrée d'anciens modèles sous de nouvelles formes."
+          "description": "Travaillez au changement intérieur et à la réforme des structures. La paix intérieure ne peut à elle seule démanteler des institutions violentes, et les réformes ne peuvent à elles seules changer nos relations. Les deux comptent, et chacune peut soutenir l'autre."
         }
       }
     },
@@ -531,7 +548,7 @@
         "Remarquez ces mêmes schémas opérant dans votre propre pensée et vos relations",
         "Pratiquez différentes façons de voir : la coopération plutôt que la compétition, la suffisance plutôt que la pénurie, l'interconnexion plutôt que la séparation",
         "Soutenez les changements structurels (nouveaux modèles de gouvernance, partage des ressources) tout en faisant le travail intérieur",
-        "Reconnaissez qu'il s'agit de \"l'un et l'autre\", pas de \"l'un ou l'autre\" — nous avons besoin d'une conscience transformée ET de structures transformées"
+        "Rappelez-vous que la paix n'exige pas que tout le monde pense pareil. De bonnes institutions peuvent aider les gens à vivre côte à côte même quand ils ne se font pas confiance"
       ]
     },
     "cta": {

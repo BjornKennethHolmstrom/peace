@@ -1,11 +1,23 @@
 {
   "Index": {
     "title": "paz",
+    "tagline": "Un mundo sin guerra es posible",
+    "text": "La paz no nos pide que seamos iguales ni que aceptemos la injusticia. Nos pide cambiar las condiciones que hacen que la violencia parezca necesaria, y seguir viéndonos unos a otros como seres humanos, incluso a través de diferencias profundas.",
     "cards": {
       "understanding": {
         "title": "Entender",
         "description": "Aprende sobre la dinámica de los conflictos y los caminos hacia la paz",
         "button": "Entender"
+      },
+      "analysis": {
+        "title": "Análisis",
+        "description": "Qué mantiene vivas las guerras y qué podría ayudar a terminarlas",
+        "button": "Mirar de Cerca"
+      },
+      "innerOuter": {
+        "title": "Interior ↔ Exterior",
+        "description": "Cómo nuestra vida interior y nuestras instituciones se dan forma mutuamente",
+        "button": "Explorar"
       },
       "discord": {
         "title": "Trabajar Juntos",
@@ -22,7 +34,7 @@
   "Navigation": {
     "message": "Juntos podemos poner fin a los conflictos armados en el mundo",
     "understanding": "Entender",
-    "innerOuter": "Interior → Exterior",
+    "innerOuter": "Interior ↔ Exterior",
     "analysis": "Análisis",
     "takeAction": "Tomar Acción",
     "discord": "Unirse a Discord",
@@ -260,10 +272,11 @@
     "introduction": "En un mundo marcado por la diversidad de culturas, valores y prioridades, los conflictos surgen a menudo cuando chocan perspectivas diferentes. La paz duradera requiere que comprendamos y respetemos estas diferencias mientras trabajamos hacia objetivos compartidos. La verdadera paz requiere trabajar tanto en las estructuras que construimos como en las mentalidades que cultivamos.",
     "barriers": {
       "title": "Las cuatro barreras para la paz",
-      "description": "Cada barrera existe tanto como un problema estructural en la forma en que interactúan las naciones como un patrón en nuestra forma de pensar:",
+      "description": "Cada barrera existe a la vez como un problema estructural en la forma en que interactúan las naciones y como un patrón en nuestra forma de pensar. Detrás de cada una hay también una necesidad que merece respeto. Una paz duradera tiene que atender esas necesidades de una manera mejor, no pedir a la gente que renuncie a ellas.",
       "labels": {
         "structural": "Estructural",
         "consciousness": "Conciencia",
+        "need": "La necesidad que hay detrás",
         "whatsNeeded": "Lo que se necesita",
         "structures": "Estructuras",
         "mindsets": "Mentalidades"
@@ -272,28 +285,32 @@
         "title": "1. La trampa de la soberanía",
         "structural": "Los estados no pueden aceptar arreglos territoriales ambiguos sin verlo como una derrota existencial",
         "consciousness": "Fusionamos la identidad con la tierra, de modo que perder territorio puede sentirse como perdernos a nosotros mismos. Cuando están en juego los hogares y la libertad de las personas, la pérdida es real y no solo un sentimiento",
-        "structures": "Marcos metasoberanos, gobernanza biorregional que trasciende las fronteras binarias",
+        "need": "Decidir nuestro propio futuro y estar protegidos de la dominación. Muchos pueblos han tenido que luchar por ello y tienen buenas razones para defenderlo",
+        "structures": "Cooperación a través de las fronteras basada en el libre consentimiento, con decisiones tomadas lo más cerca posible de la gente",
         "mindsets": "Identidades fluidas que pueden sostener múltiples pertenencias (local, regional, humana, planetaria)"
       },
       "resources": {
         "title": "2. El uso de recursos como armas",
         "structural": "Los recursos estratégicos se convierten en armas en la competencia; compartir el control equivale a una derrota estratégica",
         "consciousness": "La mentalidad de escasez impulsa el acaparamiento incluso cuando la cooperación crearía abundancia",
-        "structures": "Gobernanza basada en el procomún, protocolos automatizados de intercambio de recursos",
+        "need": "Tener suficiente energía, alimentos y trabajo para superar los tiempos difíciles, sin quedar a merced de otros",
+        "structures": "Recursos compartidos bajo reglas que todos puedan comprobar y en las que puedan confiar, para que nadie quede excluido",
         "mindsets": "Cambio de 'mío vs. tuyo' a 'nuestro para administrar'; abundancia a través de la cooperación"
       },
       "competition": {
         "title": "3. Competencia de ganancia relativa",
         "structural": "Las grandes potencias optimizan para la desventaja del rival en lugar de la estabilidad absoluta",
         "consciousness": "La autovalía se mide a través de la dominación; el éxito de los demás se siente como una pérdida personal",
-        "structures": "Marcos de ganancia absoluta que recompensan la contribución planetaria sobre la posición de poder",
+        "need": "Tener seguridad y respeto, y libertad para dar forma a nuestra propia vida. Cuando otros han usado su fuerza contra nosotros, quedarse atrás puede ser realmente peligroso",
+        "structures": "Acuerdos que den más seguridad a todos sin dejar a nadie indefenso",
         "mindsets": "Seguridad a través de la prosperidad compartida, no a través de la debilidad de los demás"
       },
       "freerider": {
         "title": "4. El problema del polizón (Free-Rider)",
         "structural": "Los actores se benefician de la inestabilidad sin penalización; el sistema recompensa la no cooperación",
         "consciousness": "Desconexión del bienestar colectivo; pensamiento de 'no es mi problema'",
-        "structures": "Aplicación de medidas contra el parasitismo, protocolos de transparencia y consecuencias",
+        "need": "No ser explotados. Pocas personas quieren llevar una carga que otros evitan, y donde no hay confianza, reservarse puede ser una forma de protegerse",
+        "structures": "Promesas que se puedan verificar, y consecuencias iguales para todos los que las incumplan",
         "mindsets": "Reconocimiento profundo de la interconexión; conciencia planetaria"
       }
     },
@@ -469,8 +486,8 @@
     }
   },
   "InnerOuter": {
-    "title": "Del trabajo interior al cambio exterior",
-    "subtitle": "Las estructuras que impiden la paz reflejan cómo se nos ha enseñado a pensar. Cambiar uno sin el otro no funciona.",
+    "title": "Cambio interior y exterior",
+    "subtitle": "Las instituciones dan forma a lo que pensamos y sentimos, y lo que pensamos y sentimos da forma a nuestras instituciones. El cambio puede empezar por cualquiera de los dos lados.",
     "connection": {
       "title": "La conexión personal-política",
       "consciousness": {
@@ -495,7 +512,7 @@
         },
         "1": {
           "title": "2. Cuestione las historias",
-          "description": "¿Qué pasaría si las fronteras no fueran sagradas? ¿Y si se compartieran los recursos? Note su resistencia: esa es la misma resistencia que bloquea el cambio sistémico a nivel global."
+          "description": "¿Y si se compartieran los recursos? ¿Y si las fronteras importaran menos porque todos estuvieran a salvo? Si siente resistencia, pregúntese qué intenta proteger. La respuesta puede mostrar lo que necesitaría un cambio justo."
         },
         "2": {
           "title": "3. Practique a escala",
@@ -503,7 +520,7 @@
         },
         "3": {
           "title": "4. Construya ambos",
-          "description": "Trabaje en la transformación interior Y en la reforma estructural. La meditación sin acción no cambia nada. La acción sin conciencia recrea viejos patrones en nuevas formas."
+          "description": "Trabaje en el cambio interior y en la reforma estructural. La paz interior no puede por sí sola desmontar instituciones violentas, y las reformas no pueden por sí solas cambiar cómo nos relacionamos. Ambas cosas importan, y cada una puede apoyar a la otra."
         }
       }
     },
@@ -531,7 +548,7 @@
         "Note estos mismos patrones operando en su propio pensamiento y relaciones",
         "Practique diferentes formas de ver: cooperación sobre competencia, suficiencia sobre escasez, interconexión sobre separación",
         "Apoye los cambios estructurales (nuevos modelos de gobernanza, intercambio de recursos) mientras realiza el trabajo interior",
-        "Reconozca que esto es 'ambos/y', no 'o esto/o lo otro': necesitamos una conciencia transformada Y estructuras transformadas"
+        "Recuerde que la paz no exige que todos pensemos igual. Las buenas instituciones pueden ayudar a las personas a convivir incluso cuando no confían unas en otras"
       ]
     },
     "cta": {
