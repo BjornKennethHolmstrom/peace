@@ -33,7 +33,7 @@ This project will:
 
 1. Clone the repository
 ```bash
-git clone https://github.com/yourusername/peace.git
+git clone https://github.com/BjornKennethHolmstrom/peace.git
 cd peace
 ```
 
@@ -75,7 +75,7 @@ We welcome contributions! Please read our contributing guidelines before submitt
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+Free for anyone to use. The code is under [0BSD](LICENSE.md), and the texts, translations and symbols are in the public domain under [CC0 1.0](LICENSE-CC0.txt). Quotations keep their own rights.
 
 ## Contact
 

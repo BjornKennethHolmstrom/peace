@@ -2,6 +2,7 @@
   "name": "peace",
   "version": "0.1.0",
   "private": true,
+  "license": "(0BSD AND CC0-1.0)",
   "scripts": {
     "dev": "next dev",
     "build": "next build && node scripts/post-build.js",

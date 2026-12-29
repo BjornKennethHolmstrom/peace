@@ -2,6 +2,15 @@
 
 All notable changes to the peace project will be documented in this file.
 
+## [0.2.0] - 2026-12-29
+
+### Added
+- Links to the sister site, faith for peace
+
+### Changed
+- License: 0BSD for code, CC0 1.0 for texts and symbols
+- The footer is now translated
+
 ## [0.1.3] - 2025-01-08
 
 ### Added

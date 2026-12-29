@@ -38,7 +38,7 @@ Translations are crucial for reaching a global audience. Here's how to help with
 
 1. **Setup Development Environment**
    ```bash
-   git clone https://github.com/yourusername/peace.git
+   git clone https://github.com/BjornKennethHolmstrom/peace.git
    cd peace
    npm install
    ```
@@ -103,6 +103,10 @@ Translations are crucial for reaching a global audience. Here's how to help with
 - Consider cultural context
 - Keep consistent terminology
 - Preserve formatting
+
+## License of Contributions
+
+By contributing, you release your work under the same terms as the rest of the project: 0BSD for code, CC0 1.0 for everything else. See [LICENSE.md](LICENSE.md).
 
 ## Pull Request Process
 

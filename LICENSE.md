@@ -1,22 +1,23 @@
-MIT License
+# License
 
-Copyright (c) 2024 Björn Kenneth Holmström
+Everything I have made for peace is free for anyone to use, for any purpose, without asking or giving credit.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+- **Code** is under the BSD Zero Clause License (0BSD), below.
+- **Texts, translations, symbols and icons** are dedicated to the public domain with [CC0 1.0](LICENSE-CC0.txt). This covers `messages/`, `docs/` and `public/`.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Not covered:
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+- **Quotations.** Quotations from other people's books, speeches and translations keep their own rights.
+- **Fonts and other packages.** The font and the code libraries the site is built with have their own licenses.
 
+Much of the text, the translations and the code was made with the help of AI. I give up whatever rights I may have in it.
+
+Versions published before 2026-12-29 were released under the MIT License and remain available under it.
+
+Björn Kenneth Holmström
+
+## BSD Zero Clause License
+
+Permission to use, copy, modify, and/or distribute this software for any purpose with or without fee is hereby granted.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.

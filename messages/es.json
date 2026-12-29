@@ -616,6 +616,7 @@
   "About": {
     "title": "Acerca de este sitio",
     "intro": "Me llamo Björn Kenneth Holmström y he creado este sitio. Se apoya en una convicción sencilla: la paz necesita tanto mejores estructuras entre nosotros como un cambio en la forma en que nos vemos unos a otros.",
+    "sister": "Este sitio tiene un sitio hermano, <faith>faith for peace</faith>, sobre cómo vivir juntos cuando entendemos la vida de maneras distintas.",
     "ai": {
       "title": "Hecho con IA",
       "p1": "Gran parte del texto se escribió con la ayuda de la IA, y las traducciones también se hicieron con IA. Pueden contener errores, y algunas cosas pueden sonar en su idioma de forma distinta a lo que yo quería decir.",
@@ -626,10 +627,19 @@
       "p1": "Este es un lugar para la reflexión. No es una fuente de noticias ni un consejo de expertos. Las guerras cambian más rápido que este sitio, así que compruebe los datos importantes en otras fuentes.",
       "p2": "No puedo hablar por las personas cuyas guerras se describen aquí. Cuando sus voces digan otra cosa, escúchelas primero a ellas."
     },
+    "license": {
+      "title": "De uso libre",
+      "text": "Los textos, las traducciones y el símbolo de este sitio son de todos. Puede copiarlos, traducirlos, modificarlos y compartirlos sin pedir permiso ni citar la fuente.",
+      "link": "Leer la licencia (en inglés)"
+    },
     "contact": {
       "title": "Contacto",
       "text": "Puede ponerse en contacto conmigo a través de la página del proyecto en GitHub:",
       "link": "Escribirme en GitHub"
     }
+  },
+  "Footer": {
+    "free": "Libre para copiar, compartir y modificar",
+    "sister": "Sitio hermano: faith for peace"
   }
 }
