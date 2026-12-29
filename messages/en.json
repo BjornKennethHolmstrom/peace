@@ -61,53 +61,107 @@
   },
   "DirectActions": {
     "title": "Take Action",
-    "description": "Direct steps toward ending armed conflicts.",
-    "sections": {
-      "contact": {
-        "title": "Contact Decision Makers",
-        "description": "Your voice matters in ending armed conflicts. Reach out to those with the power to make change.",
-        "howTo": "How to contact effectively:",
-        "steps": {
-          "findReps": "Identify your representatives and relevant diplomatic missions",
-          "writeLetter": "Write a clear, concise message focusing on specific actions needed",
-          "followUp": "Follow up regularly and share responses with others"
+    "intro": "No one can end a war alone, but no one has to. You don't need to be a diplomat or an activist. Choose what feels meaningful and possible for you.",
+    "safety": {
+      "title": "Your Safety Comes First",
+      "text": "Depending on where you live, protesting, donating, posting online or contacting certain organisations can carry risks. In some countries, including Russia, people have been fined or prosecuted for supporting banned organisations, or even for sharing links to them. Choose only what is safe for you. You never have to make what you do public.",
+      "war": "Is war part of your own life? <war>Go straight to the part written for you.</war>"
+    },
+    "minutes": {
+      "title": "If You Have Ten Minutes",
+      "items": [
+        {
+          "title": "Start with one war",
+          "text": "Choose one you care about, perhaps one that rarely makes the news, and find out what the people living through it are asking for. <crisiswatch>CrisisWatch</crisiswatch> follows conflicts around the world, month by month."
+        },
+        {
+          "title": "Write to someone who represents you",
+          "text": "Name the conflict, ask for one specific thing, and say in your own words why it matters to you. You could ask for humanitarian aid, support for peace talks or protection for refugees."
+        },
+        {
+          "title": "Pause before you share",
+          "text": "Who is saying this, when is it from, and does anyone independent confirm it? If you can't tell, don't pass it on. Never share pictures or stories that could identify vulnerable people without their consent."
         }
-      },
-      "aid": {
-        "title": "Support Humanitarian Aid",
-        "description": "Help organizations providing direct assistance in conflict zones.",
-        "howTo": "How to help effectively:",
-        "steps": {
-          "research": "Research organizations working in the conflict area",
-          "verify": "Verify their credentials and track record",
-          "support": "Contribute and encourage others to support verified organizations"
+      ]
+    },
+    "money": {
+      "title": "If You Have Money to Give",
+      "intro": "These are examples, not a ranking. Look into an organisation yourself before you give.",
+      "wide": "In many conflicts",
+      "wideItems": [
+        "<redcross>International Committee of the Red Cross</redcross>: helps people on all sides of armed conflicts",
+        "<peacedirect>Peace Direct</peacedirect>: supports local people who are building peace where they live",
+        "<nvp>Nonviolent Peaceforce</nvp>: protects civilians without using weapons"
+      ],
+      "local": "Close to the people affected",
+      "localItems": [
+        "<sudan>Mutual Aid Sudan Coalition</sudan>: passes donations on to volunteers in Sudan who help their own neighbourhoods",
+        "<eastsos>East SOS</eastsos>: a Ukrainian foundation that evacuates and supports people near the front line",
+        "<cfp>Combatants for Peace</cfp>: Palestinians and Israelis working together for peace without violence"
+      ],
+      "more": "<peaceinsight>Peace Insight</peaceinsight> maps local peace groups in many countries. Being listed there is not a guarantee, so check before you give."
+    },
+    "skills": {
+      "title": "If You Have Time or Skills",
+      "items": [
+        {
+          "title": "Languages",
+          "text": "Volunteer with <twb>Translators without Borders</twb>, or help <report>correct the translations on this site</report>."
+        },
+        {
+          "title": "Research",
+          "text": "Find out how one war ended, and what helped the peace last or made it fail. Share what you learn."
+        },
+        {
+          "title": "Writing, art or music",
+          "text": "Help people see the human beings behind the headlines, or imagine what peace could look like."
+        },
+        {
+          "title": "Technology",
+          "text": "Offer your skills to a peace or aid organisation, or help improve this site."
+        },
+        {
+          "title": "Listening",
+          "text": "When it feels safe, listen to someone who sees things differently from you, and try to understand before you answer."
         }
-      },
-      "info": {
-        "title": "Share Verified Information",
-        "description": "Help spread accurate information about conflicts and peace efforts.",
-        "howTo": "How to share responsibly:",
-        "steps": {
-          "verify": "Always verify information through multiple reliable sources",
-          "focus": "Focus on constructive developments and solutions",
-          "share": "Share through appropriate channels with clear context"
-        }
-      },
-      "political": {
-        "title": "Start Political Action",
-        "description": "Create or join political initiatives for peace.",
-        "howTo": "How to make political impact:",
-        "steps": {
-          "start": "Start or join a peace-focused political movement",
-          "organize": "Organize peaceful demonstrations and events",
-          "build": "Build coalitions with other peace-oriented groups"
-        }
-      },
-      "discord": {
-        "title": "Work Together",
-        "description": "Join others actively working to end armed conflicts. Coordinate actions and share resources.",
-        "button": "Join Discord Server"
-      }
+      ],
+      "travel": "Please don't travel to a war zone on your own to help. Go through an experienced organisation that works with the people who live there."
+    },
+    "home": {
+      "title": "Close to Home",
+      "items": [
+        "Ask people who have fled from war what would help. It may be language practice, paperwork or simply company.",
+        "Join a local peace group, or start one with a few friends.",
+        "Take part in peaceful demonstrations where it is safe."
+      ]
+    },
+    "together": {
+      "title": "Work Together for Lasting Change",
+      "intro": "Ending one war is not the same as preventing the next. That takes many people, working together over a long time.",
+      "items": [
+        "Press governments and international institutions to keep their promises and answer for what they do.",
+        "Look into who gains from war, and support changes that make peace the better choice.",
+        "Bring together people with different knowledge and experience to work on better alternatives."
+      ],
+      "invite": "If you want to explore this with others, <project>this project is open to everyone on GitHub</project>."
+    },
+    "war": {
+      "title": "If War Is Part of Your Life",
+      "text": "You may be trying to survive, protect your family, grieve or find somewhere safe to live. Nothing on this page is something you owe anyone. You don't owe anyone forgiveness or reconciliation either.",
+      "family": "If you have lost contact with your family, the Red Cross and Red Crescent can help you search through <familylinks>Family Links</familylinks>. They cannot always find the person, but the service is free.",
+      "unhcr": "If you have had to flee, <unhcr>UNHCR Help</unhcr> has information about your rights and the support available, country by country."
+    },
+    "self": {
+      "title": "Look After Yourself",
+      "text": "Following wars closely can wear you down. Resting does not mean you have stopped caring. You are allowed to rest."
+    },
+    "closing": "Peace is not the absence of disagreement. We can challenge injustice, hold people to account and disagree deeply without treating anyone as less than human.",
+    "checked": "Links last checked: {date}.",
+    "report": "<report>Tell me about a broken link or a local group I should know about.</report>",
+    "discord": {
+      "title": "Work Together",
+      "description": "Join others actively working to end armed conflicts. Coordinate actions and share resources.",
+      "button": "Join Discord Server"
     }
   },
   "Understanding": {
@@ -406,7 +460,7 @@
         "sources": {
           "title": "Sources",
           "un": "UN General Assembly: resolution on the aggression against Ukraine (2022)",
-          "truce": "The Moscow Times: Russia rejects a permanent ceasefire (28 December 2026)",
+          "truce": "Al Jazeera: attacks resume after the Christmas truce (26 December 2026)",
           "ohchr": "UN Human Rights: civilian harm in Ukraine, November 2026 update (PDF, in English)",
           "icc": "International Criminal Court: arrest warrants over the deportation of children (17 March 2023)",
           "tribunal": "Council of Europe: Special Tribunal for the Crime of Aggression against Ukraine"

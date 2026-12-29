@@ -61,53 +61,107 @@
   },
   "DirectActions": {
     "title": "Tomar Acción",
-    "description": "Pasos directos hacia el fin de los conflictos armados.",
-    "sections": {
-      "contact": {
-        "title": "Contactar a los Tomadores de Decisiones",
-        "description": "Tu voz es importante para terminar los conflictos armados. Contacta a quienes tienen el poder de generar cambios.",
-        "howTo": "Cómo comunicarse efectivamente:",
-        "steps": {
-          "findReps": "Identifica a tus representantes y misiones diplomáticas relevantes",
-          "writeLetter": "Escribe un mensaje claro y conciso enfocado en acciones específicas necesarias",
-          "followUp": "Da seguimiento regularmente y comparte las respuestas con otros"
+    "intro": "Nadie puede acabar con una guerra por sí solo, pero nadie tiene que hacerlo solo. No hace falta ser diplomático ni activista. Elija lo que le parezca valioso y posible.",
+    "safety": {
+      "title": "Su seguridad es lo primero",
+      "text": "Según el lugar donde viva, protestar, donar, publicar en internet o contactar con ciertas organizaciones puede implicar riesgos. En algunos países, entre ellos Rusia, se ha multado o procesado a personas por apoyar a organizaciones prohibidas, o incluso por compartir enlaces a ellas. Elija solo lo que sea seguro para usted. Nunca tiene que hacer público lo que hace.",
+      "war": "¿La guerra forma parte de su propia vida? <war>Vaya directamente a la parte escrita para usted.</war>"
+    },
+    "minutes": {
+      "title": "Si tiene diez minutos",
+      "items": [
+        {
+          "title": "Empiece por una guerra",
+          "text": "Elija una que le importe, quizá una que rara vez sale en las noticias, y averigüe qué piden las personas que la viven. <crisiswatch>CrisisWatch</crisiswatch> sigue los conflictos del mundo mes a mes (en inglés)."
+        },
+        {
+          "title": "Escriba a alguien que le represente",
+          "text": "Nombre el conflicto, pida una cosa concreta y diga con sus propias palabras por qué le importa. Puede pedir ayuda humanitaria, apoyo a las conversaciones de paz o protección para los refugiados."
+        },
+        {
+          "title": "Haga una pausa antes de compartir",
+          "text": "¿Quién lo dice, de cuándo es y lo confirma alguna fuente independiente? Si no puede saberlo, no lo difunda. Nunca comparta sin su consentimiento imágenes o historias que permitan identificar a personas vulnerables."
         }
-      },
-      "aid": {
-        "title": "Apoyar la Ayuda Humanitaria",
-        "description": "Ayuda a organizaciones que proporcionan asistencia directa en zonas de conflicto.",
-        "howTo": "Cómo ayudar efectivamente:",
-        "steps": {
-          "research": "Investiga organizaciones que trabajan en el área de conflicto",
-          "verify": "Verifica sus credenciales y trayectoria",
-          "support": "Contribuye y anima a otros a apoyar organizaciones verificadas"
+      ]
+    },
+    "money": {
+      "title": "Si puede dar dinero",
+      "intro": "Son ejemplos, no una clasificación. Infórmese usted mismo sobre una organización antes de donar.",
+      "wide": "En muchos conflictos",
+      "wideItems": [
+        "<redcross>Comité Internacional de la Cruz Roja</redcross>: ayuda a personas de todos los bandos en los conflictos armados",
+        "<peacedirect>Peace Direct</peacedirect>: apoya a quienes construyen la paz en el lugar donde viven",
+        "<nvp>Nonviolent Peaceforce</nvp>: protege a la población civil sin usar armas"
+      ],
+      "local": "Cerca de las personas afectadas",
+      "localItems": [
+        "<sudan>Mutual Aid Sudan Coalition</sudan>: hace llegar las donaciones a voluntarios de Sudán que ayudan en sus propios barrios",
+        "<eastsos>East SOS</eastsos>: una fundación ucraniana que evacúa y apoya a personas cerca del frente",
+        "<cfp>Combatants for Peace</cfp>: palestinos e israelíes que trabajan juntos por la paz sin violencia"
+      ],
+      "more": "<peaceinsight>Peace Insight</peaceinsight> recoge en un mapa grupos locales de paz de muchos países. Aparecer allí no es una garantía, así que compruébelo antes de donar."
+    },
+    "skills": {
+      "title": "Si tiene tiempo o habilidades",
+      "items": [
+        {
+          "title": "Idiomas",
+          "text": "Colabore como voluntario con <twb>Translators without Borders</twb>, o ayude a <report>corregir las traducciones de este sitio</report>."
+        },
+        {
+          "title": "Investigación",
+          "text": "Averigüe cómo terminó una guerra y qué ayudó a que la paz durara o la hizo fracasar. Comparta lo que aprenda."
+        },
+        {
+          "title": "Escritura, arte o música",
+          "text": "Ayude a ver a los seres humanos detrás de los titulares, o a imaginar cómo podría ser la paz."
+        },
+        {
+          "title": "Tecnología",
+          "text": "Ofrezca sus habilidades a una organización de paz o de ayuda, o ayude a mejorar este sitio."
+        },
+        {
+          "title": "Escuchar",
+          "text": "Cuando se sienta seguro, escuche a alguien que vea las cosas de otra manera, e intente comprender antes de responder."
         }
-      },
-      "info": {
-        "title": "Compartir Información Verificada",
-        "description": "Ayuda a difundir información precisa sobre conflictos y esfuerzos de paz.",
-        "howTo": "Cómo compartir responsablemente:",
-        "steps": {
-          "verify": "Siempre verifica la información a través de múltiples fuentes confiables",
-          "focus": "Concéntrate en desarrollos constructivos y soluciones",
-          "share": "Comparte a través de canales apropiados con contexto claro"
-        }
-      },
-      "political": {
-        "title": "Iniciar Acción Política",
-        "description": "Crea o únete a iniciativas políticas por la paz.",
-        "howTo": "Cómo generar impacto político:",
-        "steps": {
-          "start": "Inicia o únete a un movimiento político enfocado en la paz",
-          "organize": "Organiza manifestaciones y eventos pacíficos",
-          "build": "Construye coaliciones con otros grupos orientados a la paz"
-        }
-      },
-      "discord": {
-        "title": "Trabajar Juntos",
-        "description": "Únete a otros que trabajan activamente para terminar los conflictos armados. Coordina acciones y comparte recursos.",
-        "button": "Unirse al Servidor de Discord"
-      }
+      ],
+      "travel": "Por favor, no viaje por su cuenta a una zona de guerra para ayudar. Hágalo a través de una organización con experiencia que trabaje con la gente del lugar."
+    },
+    "home": {
+      "title": "Cerca de casa",
+      "items": [
+        "Pregunte a las personas que han huido de la guerra qué les ayudaría. Puede ser practicar el idioma, ayuda con el papeleo o simplemente compañía.",
+        "Únase a un grupo local por la paz, o cree uno con algunos amigos.",
+        "Participe en manifestaciones pacíficas donde sea seguro."
+      ]
+    },
+    "together": {
+      "title": "Trabajar juntos por un cambio duradero",
+      "intro": "Acabar con una guerra no es lo mismo que evitar la siguiente. Para eso hacen falta muchas personas que trabajen juntas durante mucho tiempo.",
+      "items": [
+        "Presione a los gobiernos y a las instituciones internacionales para que cumplan sus promesas y respondan por sus actos.",
+        "Averigüe quién gana con la guerra, y apoye cambios que hagan de la paz la mejor opción.",
+        "Reúna a personas con conocimientos y experiencias distintos para trabajar en mejores alternativas."
+      ],
+      "invite": "Si quiere explorar esto con otras personas, <project>este proyecto está abierto a todos en GitHub</project>."
+    },
+    "war": {
+      "title": "Si la guerra forma parte de su vida",
+      "text": "Quizá esté intentando sobrevivir, proteger a su familia, llorar una pérdida o encontrar un lugar seguro donde vivir. Nada de lo que hay en esta página es algo que usted le deba a nadie. Tampoco le debe a nadie el perdón ni la reconciliación.",
+      "family": "Si ha perdido el contacto con su familia, la Cruz Roja y la Media Luna Roja pueden ayudarle a buscarla a través de <familylinks>Family Links</familylinks>. No siempre se encuentra a la persona, pero el servicio es gratuito.",
+      "unhcr": "Si ha tenido que huir, <unhcr>UNHCR Help</unhcr> ofrece información sobre sus derechos y la ayuda disponible, país por país."
+    },
+    "self": {
+      "title": "Cuídese",
+      "text": "Seguir las guerras de cerca puede agotar. Descansar no significa que haya dejado de importarle. Tiene derecho a descansar."
+    },
+    "closing": "La paz no es la ausencia de desacuerdo. Podemos enfrentarnos a la injusticia, exigir responsabilidades y discrepar profundamente sin tratar a nadie como menos que humano.",
+    "checked": "Última comprobación de los enlaces: {date}.",
+    "report": "<report>Avíseme de un enlace roto o de un grupo local que debería conocer.</report>",
+    "discord": {
+      "title": "Trabajar Juntos",
+      "description": "Únete a otros que trabajan activamente para terminar los conflictos armados. Coordina acciones y comparte recursos.",
+      "button": "Unirse al Servidor de Discord"
     }
   },
   "Understanding": {
@@ -402,7 +456,7 @@
         "sources": {
           "title": "Fuentes",
           "un": "Asamblea General de la ONU: resolución sobre la agresión contra Ucrania (2022)",
-          "truce": "The Moscow Times: Rusia rechaza un alto el fuego permanente (28 de diciembre de 2026)",
+          "truce": "Al Jazeera: se reanudan los ataques tras la tregua de Navidad (26 de diciembre de 2026, en inglés)",
           "ohchr": "Derechos Humanos de la ONU: víctimas civiles en Ucrania, noviembre de 2026 (PDF, en inglés)",
           "icc": "Corte Penal Internacional: órdenes de arresto por la deportación de niños (17 de marzo de 2023)",
           "tribunal": "Consejo de Europa: Tribunal Especial para el Crimen de Agresión contra Ucrania"

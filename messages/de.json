@@ -61,53 +61,107 @@
   },
   "DirectActions": {
     "title": "Aktiv Werden",
-    "description": "Direkte Schritte zur Beendigung bewaffneter Konflikte.",
-    "sections": {
-      "contact": {
-        "title": "Entscheidungsträger Kontaktieren",
-        "description": "Ihre Stimme zählt bei der Beendigung bewaffneter Konflikte. Wenden Sie sich an diejenigen, die Veränderungen bewirken können.",
-        "howTo": "So kommunizieren Sie effektiv:",
-        "steps": {
-          "findReps": "Identifizieren Sie Ihre Vertreter und relevante diplomatische Missionen",
-          "writeLetter": "Verfassen Sie eine klare, präzise Nachricht mit Fokus auf konkrete notwendige Maßnahmen",
-          "followUp": "Bleiben Sie regelmäßig dran und teilen Sie Antworten mit anderen"
+    "intro": "Niemand kann einen Krieg allein beenden, aber das muss auch niemand. Sie müssen weder diplomatisch noch aktivistisch tätig sein. Wählen Sie, was Ihnen sinnvoll und möglich erscheint.",
+    "safety": {
+      "title": "Ihre Sicherheit geht vor",
+      "text": "Je nachdem, wo Sie leben, können Proteste, Spenden, Beiträge im Internet oder der Kontakt zu bestimmten Organisationen riskant sein. In manchen Ländern, darunter Russland, wurden Menschen bestraft oder verfolgt, weil sie verbotene Organisationen unterstützt oder auch nur Links zu ihnen geteilt haben. Wählen Sie nur, was für Sie sicher ist. Sie müssen nie öffentlich machen, was Sie tun.",
+      "war": "Gehört Krieg zu Ihrem eigenen Leben? <war>Hier geht es direkt zu dem Teil, der für Sie geschrieben ist.</war>"
+    },
+    "minutes": {
+      "title": "Wenn Sie zehn Minuten haben",
+      "items": [
+        {
+          "title": "Beginnen Sie mit einem Krieg",
+          "text": "Wählen Sie einen, der Ihnen nahegeht, vielleicht einen, der selten in den Nachrichten ist, und finden Sie heraus, worum die Menschen bitten, die ihn erleben. <crisiswatch>CrisisWatch</crisiswatch> verfolgt Monat für Monat Konflikte auf der ganzen Welt (auf Englisch)."
+        },
+        {
+          "title": "Schreiben Sie jemandem, der Sie politisch vertritt",
+          "text": "Nennen Sie den Konflikt, bitten Sie um eine konkrete Sache und sagen Sie in eigenen Worten, warum sie Ihnen wichtig ist. Das kann humanitäre Hilfe sein, Unterstützung für Friedensgespräche oder Schutz für Geflüchtete."
+        },
+        {
+          "title": "Halten Sie inne, bevor Sie etwas teilen",
+          "text": "Wer sagt das, von wann ist es, und bestätigt es eine unabhängige Quelle? Wenn Sie es nicht herausfinden können, geben Sie es nicht weiter. Teilen Sie nie ohne Zustimmung Bilder oder Geschichten, an denen schutzbedürftige Menschen zu erkennen sind."
         }
-      },
-      "aid": {
-        "title": "Humanitäre Hilfe Unterstützen",
-        "description": "Helfen Sie Organisationen, die direkte Unterstützung in Konfliktgebieten leisten.",
-        "howTo": "So helfen Sie effektiv:",
-        "steps": {
-          "research": "Recherchieren Sie Organisationen, die im Konfliktgebiet tätig sind",
-          "verify": "Überprüfen Sie deren Qualifikationen und Erfolgsbilanz",
-          "support": "Leisten Sie einen Beitrag und ermutigen Sie andere, verifizierte Organisationen zu unterstützen"
+      ]
+    },
+    "money": {
+      "title": "Wenn Sie Geld geben können",
+      "intro": "Dies sind Beispiele, keine Rangliste. Informieren Sie sich selbst über eine Organisation, bevor Sie spenden.",
+      "wide": "In vielen Konflikten",
+      "wideItems": [
+        "<redcross>Internationales Komitee vom Roten Kreuz</redcross>: hilft Menschen auf allen Seiten bewaffneter Konflikte",
+        "<peacedirect>Peace Direct</peacedirect>: unterstützt Menschen, die dort Frieden schaffen, wo sie leben",
+        "<nvp>Nonviolent Peaceforce</nvp>: schützt die Zivilbevölkerung ohne Waffen"
+      ],
+      "local": "Nah bei den Betroffenen",
+      "localItems": [
+        "<sudan>Mutual Aid Sudan Coalition</sudan>: gibt Spenden an Freiwillige im Sudan weiter, die in ihrer eigenen Nachbarschaft helfen",
+        "<eastsos>East SOS</eastsos>: eine ukrainische Stiftung, die Menschen nahe der Front evakuiert und unterstützt",
+        "<cfp>Combatants for Peace</cfp>: Menschen aus Palästina und Israel, die sich gemeinsam gewaltfrei für Frieden einsetzen"
+      ],
+      "more": "<peaceinsight>Peace Insight</peaceinsight> zeigt lokale Friedensgruppen in vielen Ländern auf einer Karte. Ein Eintrag dort ist keine Garantie, prüfen Sie also, bevor Sie spenden."
+    },
+    "skills": {
+      "title": "Wenn Sie Zeit oder Fähigkeiten haben",
+      "items": [
+        {
+          "title": "Sprachen",
+          "text": "Engagieren Sie sich bei <twb>Translators without Borders</twb> oder helfen Sie, <report>die Übersetzungen auf dieser Seite zu verbessern</report>."
+        },
+        {
+          "title": "Recherche",
+          "text": "Finden Sie heraus, wie ein Krieg endete und was den Frieden halten oder scheitern ließ. Teilen Sie, was Sie erfahren."
+        },
+        {
+          "title": "Schreiben, Kunst oder Musik",
+          "text": "Helfen Sie anderen, die Menschen hinter den Schlagzeilen zu sehen oder sich vorzustellen, wie Frieden aussehen könnte."
+        },
+        {
+          "title": "Technik",
+          "text": "Bieten Sie Ihre Fähigkeiten einer Friedens- oder Hilfsorganisation an, oder helfen Sie, diese Seite zu verbessern."
+        },
+        {
+          "title": "Zuhören",
+          "text": "Wenn es sich sicher anfühlt, hören Sie jemandem zu, der die Dinge anders sieht als Sie, und versuchen Sie zu verstehen, bevor Sie antworten."
         }
-      },
-      "info": {
-        "title": "Verifizierte Informationen Teilen",
-        "description": "Helfen Sie dabei, genaue Informationen über Konflikte und Friedensbemühungen zu verbreiten.",
-        "howTo": "So teilen Sie verantwortungsvoll:",
-        "steps": {
-          "verify": "Überprüfen Sie Informationen immer durch mehrere verlässliche Quellen",
-          "focus": "Konzentrieren Sie sich auf konstruktive Entwicklungen und Lösungen",
-          "share": "Teilen Sie über geeignete Kanäle mit klarem Kontext"
-        }
-      },
-      "political": {
-        "title": "Politische Aktion Starten",
-        "description": "Gründen oder unterstützen Sie politische Friedensinitiativen.",
-        "howTo": "So erzielen Sie politische Wirkung:",
-        "steps": {
-          "start": "Gründen oder unterstützen Sie eine friedensorientierte politische Bewegung",
-          "organize": "Organisieren Sie friedliche Demonstrationen und Veranstaltungen",
-          "build": "Bilden Sie Koalitionen mit anderen friedensorientierten Gruppen"
-        }
-      },
-      "discord": {
-        "title": "Zusammen Arbeiten",
-        "description": "Schließen Sie sich anderen an, die aktiv an der Beendigung bewaffneter Konflikte arbeiten. Koordinieren Sie Aktionen und teilen Sie Ressourcen.",
-        "button": "Discord-Server Beitreten"
-      }
+      ],
+      "travel": "Bitte reisen Sie nicht auf eigene Faust in ein Kriegsgebiet, um zu helfen. Wenden Sie sich an eine erfahrene Organisation, die mit den Menschen vor Ort zusammenarbeitet."
+    },
+    "home": {
+      "title": "In Ihrer Nähe",
+      "items": [
+        "Fragen Sie Menschen, die vor Krieg geflohen sind, was ihnen helfen würde. Vielleicht ist es Sprachpraxis, Hilfe mit Formularen oder einfach Gesellschaft.",
+        "Schließen Sie sich einer lokalen Friedensgruppe an, oder gründen Sie eine mit ein paar Freunden.",
+        "Nehmen Sie an friedlichen Demonstrationen teil, wo es sicher ist."
+      ]
+    },
+    "together": {
+      "title": "Gemeinsam für dauerhaften Wandel",
+      "intro": "Einen Krieg zu beenden ist nicht dasselbe, wie den nächsten zu verhindern. Dafür braucht es viele Menschen, die lange zusammenarbeiten.",
+      "items": [
+        "Drängen Sie Regierungen und internationale Institutionen, ihre Versprechen zu halten und für ihr Handeln einzustehen.",
+        "Gehen Sie der Frage nach, wer vom Krieg profitiert, und unterstützen Sie Veränderungen, die Frieden zur besseren Wahl machen.",
+        "Bringen Sie Menschen mit unterschiedlichem Wissen und unterschiedlichen Erfahrungen zusammen, um an besseren Alternativen zu arbeiten."
+      ],
+      "invite": "Wenn Sie das mit anderen erkunden möchten: <project>Dieses Projekt steht auf GitHub allen offen</project>."
+    },
+    "war": {
+      "title": "Wenn Krieg Teil Ihres Lebens ist",
+      "text": "Vielleicht versuchen Sie zu überleben, Ihre Familie zu schützen, zu trauern oder einen sicheren Ort zum Leben zu finden. Nichts auf dieser Seite sind Sie irgendjemandem schuldig. Sie schulden auch niemandem Vergebung oder Versöhnung.",
+      "family": "Wenn Sie den Kontakt zu Ihrer Familie verloren haben, können das Rote Kreuz und der Rote Halbmond Ihnen über <familylinks>Family Links</familylinks> bei der Suche helfen. Nicht immer wird die Person gefunden, aber der Dienst ist kostenlos.",
+      "unhcr": "Wenn Sie fliehen mussten, finden Sie bei <unhcr>UNHCR Help</unhcr> für einzelne Länder Informationen über Ihre Rechte und verfügbare Hilfe."
+    },
+    "self": {
+      "title": "Achten Sie auf sich",
+      "text": "Kriege ständig zu verfolgen kann zermürben. Sich auszuruhen heißt nicht, dass es Ihnen egal geworden ist. Sie dürfen sich ausruhen."
+    },
+    "closing": "Frieden ist nicht die Abwesenheit von Meinungsverschiedenheiten. Wir können Unrecht entgegentreten, Verantwortung einfordern und einander tief widersprechen, ohne irgendjemandem das Menschsein abzusprechen.",
+    "checked": "Links zuletzt geprüft: {date}.",
+    "report": "<report>Melden Sie mir einen defekten Link oder eine lokale Gruppe, die ich kennen sollte.</report>",
+    "discord": {
+      "title": "Zusammen Arbeiten",
+      "description": "Schließen Sie sich anderen an, die aktiv an der Beendigung bewaffneter Konflikte arbeiten. Koordinieren Sie Aktionen und teilen Sie Ressourcen.",
+      "button": "Discord-Server Beitreten"
     }
   },
   "Understanding": {
@@ -402,7 +456,7 @@
         "sources": {
           "title": "Quellen",
           "un": "UN-Generalversammlung: Resolution zur Aggression gegen die Ukraine (2022)",
-          "truce": "The Moscow Times: Russland lehnt eine dauerhafte Waffenruhe ab (28. Dezember 2026)",
+          "truce": "Al Jazeera: Angriffe nach der Weihnachtswaffenruhe wieder aufgenommen (26. Dezember 2026, auf Englisch)",
           "ohchr": "UN-Menschenrechtsbüro: Schäden für die Zivilbevölkerung in der Ukraine, November 2026 (PDF, auf Englisch)",
           "icc": "Internationaler Strafgerichtshof: Haftbefehle wegen der Deportation von Kindern (17. März 2023)",
           "tribunal": "Europarat: Sondertribunal für das Verbrechen der Aggression gegen die Ukraine"

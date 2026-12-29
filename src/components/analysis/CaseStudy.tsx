@@ -8,7 +8,7 @@ import Card from '@/components/ui/card';
 // Numbered in the order they are cited
 const sources = [
   { key: 'un', url: 'https://news.un.org/en/story/2022/03/1113152' },
-  { key: 'truce', url: 'https://www.themoscowtimes.com/2026/12/28/russia-wont-agree-to-permanent-ceasefire-lavrov-tells-tass-a812624' },
+  { key: 'truce', url: 'https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor' },
   { key: 'ohchr', url: 'https://ukraine.ohchr.org/sites/default/files/2026-12/Ukraine_protection_of_civilians_in_armed_conflict_November_ENG.pdf' },
   { key: 'icc', url: 'https://www.icc-cpi.int/news/situation-ukraine-icc-judges-issue-arrest-warrants-against-vladimir-vladimirovich-putin-and' },
   { key: 'tribunal', url: 'https://www.coe.int/en/web/special-tribunal-ukraine/about' },
