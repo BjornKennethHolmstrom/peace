@@ -3,6 +3,7 @@ import { use } from 'react';
 import { useTranslations } from 'next-intl';
 import { setRequestLocale } from 'next-intl/server';
 import Link from 'next/link';
+import { pageMetadata } from '@/lib/metadata';
 
 export function generateStaticParams() {
   return [
@@ -17,6 +18,8 @@ export function generateStaticParams() {
     { locale: 'de' }
   ];
 }
+
+export const generateMetadata = pageMetadata('InnerOuter.title', 'InnerOuter.subtitle');
 
 export default function InnerOuterPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = use(params);
@@ -39,19 +42,19 @@ export default function InnerOuterPage({ params }: { params: Promise<{ locale: s
           <h2 className="text-2xl mb-6">{t('connection.title')}</h2>
           
           <div className="space-y-6">
-            <div className="border-l-4 border-black pl-6">
+            <div className="border-s-4 border-black ps-6">
               <p className="text-gray-700 mb-2">{t('connection.consciousness.individual')}</p>
               <p className="text-center text-2xl my-4">↕</p>
               <p className="text-gray-700">{t('connection.consciousness.political')}</p>
             </div>
 
-            <div className="border-l-4 border-black pl-6">
+            <div className="border-s-4 border-black ps-6">
               <p className="text-gray-700 mb-2">{t('connection.practice.personal')}</p>
               <p className="text-center text-2xl my-4">↕</p>
               <p className="text-gray-700">{t('connection.practice.political')}</p>
             </div>
 
-            <div className="border-l-4 border-black pl-6">
+            <div className="border-s-4 border-black ps-6">
               <p className="text-gray-700 mb-2">{t('connection.resource.inner')}</p>
               <p className="text-center text-2xl my-4">↕</p>
               <p className="text-gray-700">{t('connection.resource.outer')}</p>
@@ -95,23 +98,13 @@ export default function InnerOuterPage({ params }: { params: Promise<{ locale: s
           </div>
         </section>
 
-        {/* The Omega Proof Connection */}
-        <section className="mb-12">
-          <h2 className="text-2xl mb-6">{t('omega.title')}</h2>
-          <div className="p-6 border-2 border-gray-300 rounded">
-            <p className="text-gray-600 mb-4">{t('omega.summary')}</p>
-            <p className="text-gray-600 mb-4">{t('omega.connection')}</p>
-            <p className="text-lg font-medium">{t('omega.key')}</p>
-          </div>
-        </section>
-
         {/* What This Means for You */}
         <section className="mb-12">
           <h2 className="text-2xl mb-6">{t('meaning.title')}</h2>
           <ul className="space-y-3">
             {[0, 1, 2, 3, 4].map((index) => (
               <li key={index} className="flex items-start">
-                <span className="text-xl mr-3">•</span>
+                <span className="text-xl me-3">•</span>
                 <span className="text-gray-600">{t(`meaning.points.${index}`)}</span>
               </li>
             ))}
@@ -122,7 +115,7 @@ export default function InnerOuterPage({ params }: { params: Promise<{ locale: s
         <section className="bg-gray-50 p-6 rounded">
           <h2 className="text-2xl mb-4">{t('cta.title')}</h2>
           <p className="text-gray-600 mb-6">{t('cta.description')}</p>
-          <div className="flex gap-4">
+          <div className="flex flex-wrap gap-4">
             <Link 
               href={`/${locale}/understanding`}
               className="px-6 py-2 border border-black hover:bg-black hover:text-white transition-colors"

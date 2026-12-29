@@ -3,6 +3,9 @@
 import { use } from 'react';
 import { useTranslations } from 'next-intl'
 import { setRequestLocale } from 'next-intl/server'
+import { pageMetadata } from '@/lib/metadata';
+
+export const generateMetadata = pageMetadata('Understanding.title', 'Understanding.description');
 
 export default function Understanding({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = use(params);
@@ -113,7 +116,7 @@ export default function Understanding({ params }: { params: Promise<{ locale: st
             <div className="p-6 border rounded">
               <h3 className="text-xl mb-3">{t('practical.research.title')}</h3>
               <p className="text-gray-600 mb-4">{t('practical.research.description')}</p>
-              <ul className="list-disc pl-5 space-y-2 text-gray-600">
+              <ul className="list-disc ps-5 space-y-2 text-gray-600">
                 <li>{t('practical.research.points.sources')}</li>
                 <li>{t('practical.research.points.context')}</li>
                 <li>{t('practical.research.points.perspectives')}</li>
@@ -123,7 +126,7 @@ export default function Understanding({ params }: { params: Promise<{ locale: st
             <div className="p-6 border rounded">
               <h3 className="text-xl mb-3">{t('practical.analysis.title')}</h3>
               <p className="text-gray-600 mb-4">{t('practical.analysis.description')}</p>
-              <ul className="list-disc pl-5 space-y-2 text-gray-600">
+              <ul className="list-disc ps-5 space-y-2 text-gray-600">
                 <li>{t('practical.analysis.points.factors')}</li>
                 <li>{t('practical.analysis.points.interests')}</li>
                 <li>{t('practical.analysis.points.solutions')}</li>

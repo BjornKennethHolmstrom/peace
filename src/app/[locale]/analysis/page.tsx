@@ -1,12 +1,17 @@
 // src/app/[locale]/analysis/page.tsx
-'use client';
-
-import React from 'react';
+import { use } from 'react';
 import { useTranslations } from 'next-intl';
+import { setRequestLocale } from 'next-intl/server';
 import { CaseStudy } from '@/components/analysis/CaseStudy';
 import { PathsToPeace } from '@/components/analysis/PathsToPeace';
+import { pageMetadata } from '@/lib/metadata';
 
-export default function AnalysisPage() {
+export const generateMetadata = pageMetadata('Analysis.title', 'Analysis.introduction');
+
+export default function AnalysisPage({ params }: { params: Promise<{ locale: string }> }) {
+  const { locale } = use(params);
+  setRequestLocale(locale);
+
   const t = useTranslations('Analysis');
 
   return (
@@ -37,7 +42,7 @@ export default function AnalysisPage() {
               </div>
               <div>
                 <p className="font-medium text-gray-700 mb-2">{t('barriers.labels.whatsNeeded')}</p>
-                <ul className="list-disc pl-5 space-y-1 text-gray-600">
+                <ul className="list-disc ps-5 space-y-1 text-gray-600">
                   <li><strong>{t('barriers.labels.structures')}:</strong> {t('barriers.sovereignty.structures')}</li>
                   <li><strong>{t('barriers.labels.mindsets')}:</strong> {t('barriers.sovereignty.mindsets')}</li>
                 </ul>
@@ -59,7 +64,7 @@ export default function AnalysisPage() {
               </div>
               <div>
                 <p className="font-medium text-gray-700 mb-2">{t('barriers.labels.whatsNeeded')}</p>
-                <ul className="list-disc pl-5 space-y-1 text-gray-600">
+                <ul className="list-disc ps-5 space-y-1 text-gray-600">
                   <li><strong>{t('barriers.labels.structures')}:</strong> {t('barriers.resources.structures')}</li>
                   <li><strong>{t('barriers.labels.mindsets')}:</strong> {t('barriers.resources.mindsets')}</li>
                 </ul>
@@ -81,7 +86,7 @@ export default function AnalysisPage() {
               </div>
               <div>
                 <p className="font-medium text-gray-700 mb-2">{t('barriers.labels.whatsNeeded')}</p>
-                <ul className="list-disc pl-5 space-y-1 text-gray-600">
+                <ul className="list-disc ps-5 space-y-1 text-gray-600">
                   <li><strong>{t('barriers.labels.structures')}:</strong> {t('barriers.competition.structures')}</li>
                   <li><strong>{t('barriers.labels.mindsets')}:</strong> {t('barriers.competition.mindsets')}</li>
                 </ul>
@@ -103,7 +108,7 @@ export default function AnalysisPage() {
               </div>
               <div>
                 <p className="font-medium text-gray-700 mb-2">{t('barriers.labels.whatsNeeded')}</p>
-                <ul className="list-disc pl-5 space-y-1 text-gray-600">
+                <ul className="list-disc ps-5 space-y-1 text-gray-600">
                   <li><strong>{t('barriers.labels.structures')}:</strong> {t('barriers.freerider.structures')}</li>
                   <li><strong>{t('barriers.labels.mindsets')}:</strong> {t('barriers.freerider.mindsets')}</li>
                 </ul>

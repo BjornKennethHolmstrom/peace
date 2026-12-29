@@ -63,7 +63,7 @@ export default function DiscordPage({ params }: { params: Promise<{ locale: stri
             {/* Information Category */}
             <div className="p-6 border rounded">
               <h3 className="text-xl mb-3">{t('structure.information.title')}</h3>
-              <ul className="list-disc pl-5 space-y-2 text-gray-600">
+              <ul className="list-disc ps-5 space-y-2 text-gray-600">
                 <li>{t('structure.information.welcome')}</li>
                 <li>{t('structure.information.present')}</li>
                 <li>{t('structure.information.questions')}</li>
@@ -73,7 +73,7 @@ export default function DiscordPage({ params }: { params: Promise<{ locale: stri
             {/* Dialogue Category */}
             <div className="p-6 border rounded">
               <h3 className="text-xl mb-3">{t('structure.dialogue.title')}</h3>
-              <ul className="list-disc pl-5 space-y-2 text-gray-600">
+              <ul className="list-disc ps-5 space-y-2 text-gray-600">
                 <li>{t('structure.dialogue.general')}</li>
                 <li>{t('structure.dialogue.diplomatic')}</li>
                 <li>{t('structure.dialogue.grassroots')}</li>
@@ -87,7 +87,7 @@ export default function DiscordPage({ params }: { params: Promise<{ locale: stri
               <div className="space-y-4">
                 <div>
                   <h4 className="font-medium mb-2">{t('structure.conflicts.channels.title')}</h4>
-                  <ul className="list-disc pl-5 space-y-2 text-gray-600">
+                  <ul className="list-disc ps-5 space-y-2 text-gray-600">
                     <li>{t('structure.conflicts.channels.ukraine')}</li>
                     <li>{t('structure.conflicts.channels.israelPalestine')}</li>
                     <li>{t('structure.conflicts.channels.myanmar')}</li>
@@ -97,7 +97,7 @@ export default function DiscordPage({ params }: { params: Promise<{ locale: stri
                 </div>
                 <div>
                   <h4 className="font-medium mb-2">{t('structure.conflicts.features.title')}</h4>
-                  <ul className="list-disc pl-5 space-y-2 text-gray-600">
+                  <ul className="list-disc ps-5 space-y-2 text-gray-600">
                     <li>{t('structure.conflicts.features.background')}</li>
                     <li>{t('structure.conflicts.features.updates')}</li>
                     <li>{t('structure.conflicts.features.resources')}</li>
@@ -114,7 +114,7 @@ export default function DiscordPage({ params }: { params: Promise<{ locale: stri
           <h2 className="text-2xl mb-6">{t('guidelines.title')}</h2>
           <div className="space-y-4">
             <p className="text-gray-600">{t('guidelines.intro')}</p>
-            <ul className="list-disc pl-5 space-y-2 text-gray-600">
+            <ul className="list-disc ps-5 space-y-2 text-gray-600">
               <li>{t('guidelines.points.dialogue')}</li>
               <li>{t('guidelines.points.focus')}</li>
               <li>{t('guidelines.points.information')}</li>

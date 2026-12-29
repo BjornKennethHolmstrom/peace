@@ -23,7 +23,7 @@ export const PathsToPeace = () => {
               <div>
                 <p className="font-medium text-gray-700 mb-2">{t('labels.systemsWeBuild')}</p>
                 <p className="text-gray-600 mb-2">{t(`paths.${index}.systems`)}</p>
-                <ul className="list-disc pl-5 space-y-1 text-gray-600">
+                <ul className="list-disc ps-5 space-y-1 text-gray-600">
                   {[0, 1].map((pointIndex) => (
                     <li key={pointIndex}>
                       {t(`paths.${index}.systemPoints.${pointIndex}`)}
@@ -34,7 +34,7 @@ export const PathsToPeace = () => {
               <div>
                 <p className="font-medium text-gray-700 mb-2">{t('labels.mindsetsCultivate')}</p>
                 <p className="text-gray-600 mb-2">{t(`paths.${index}.mindsets`)}</p>
-                <ul className="list-disc pl-5 space-y-1 text-gray-600">
+                <ul className="list-disc ps-5 space-y-1 text-gray-600">
                   {[0, 1].map((pointIndex) => (
                     <li key={pointIndex}>
                       {t(`paths.${index}.mindsetPoints.${pointIndex}`)}

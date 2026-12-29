@@ -1,7 +1,7 @@
 import { Inter } from 'next/font/google'
 import { notFound } from 'next/navigation'
 import { NextIntlClientProvider } from 'next-intl'
-import { setRequestLocale } from 'next-intl/server'
+import { getTranslations, setRequestLocale } from 'next-intl/server'
 import Header from '@/components/layout/Header'
 import Footer from '@/components/layout/Footer'
 import { locales, isValidLocale, isRtlLocale } from '@/config/i18n'
@@ -13,15 +13,13 @@ export function generateStaticParams() {
   return locales.map((locale) => ({ locale }))
 }
 
-export function generateMetadata() {
+export async function generateMetadata({ params }: { params: Promise<{ locale: string }> }) {
+  const { locale } = await params
+  const t = await getTranslations({ locale, namespace: 'Navigation' })
+
   return {
-    title: 'peace',
-    description: 'Global peace for humanity',
-    icons: {
-      icon: [
-        { url: '/peace-heart.svg', type: 'image/svg+xml' },
-      ],
-    },
+    title: { default: 'peace', template: '%s | peace' },
+    description: t('message'),
   }
 }
 

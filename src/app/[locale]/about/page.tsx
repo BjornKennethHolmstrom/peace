@@ -1,8 +1,11 @@
 import { use } from 'react';
 import { useTranslations } from 'next-intl';
 import { setRequestLocale } from 'next-intl/server';
+import { pageMetadata } from '@/lib/metadata';
 
 const contactUrl = 'https://github.com/BjornKennethHolmstrom/peace/issues';
+
+export const generateMetadata = pageMetadata('About.title', 'About.intro');
 
 export default function AboutPage({ params }: { params: Promise<{ locale: string }> }) {
   const { locale } = use(params);

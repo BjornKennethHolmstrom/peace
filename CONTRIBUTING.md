@@ -134,7 +134,6 @@ Translations are crucial for reaching a global audience. Here's how to help with
 
 - Check existing documentation
 - Review closed issues for similar problems
-- Ask in Discord community
 - Create new issue if needed
 
 ## Recognition

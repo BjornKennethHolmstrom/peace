@@ -5,17 +5,30 @@ import React from 'react';
 import { useTranslations } from 'next-intl';
 import Card from '@/components/ui/card';
 
-const sources = {
-  un: 'https://news.un.org/en/story/2022/03/1113152',
-  ohchr: 'https://ukraine.ohchr.org/en/reports/protection-of-civilians',
-  icc: 'https://www.icc-cpi.int/situations/ukraine',
-  tribunal: 'https://www.coe.int/en/web/special-tribunal-ukraine/about',
-} as const;
+// Numbered in the order they are cited
+const sources = [
+  { key: 'un', url: 'https://news.un.org/en/story/2022/03/1113152' },
+  { key: 'truce', url: 'https://www.themoscowtimes.com/2026/12/28/russia-wont-agree-to-permanent-ceasefire-lavrov-tells-tass-a812624' },
+  { key: 'ohchr', url: 'https://ukraine.ohchr.org/sites/default/files/2026-12/Ukraine_protection_of_civilians_in_armed_conflict_November_ENG.pdf' },
+  { key: 'icc', url: 'https://www.icc-cpi.int/news/situation-ukraine-icc-judges-issue-arrest-warrants-against-vladimir-vladimirovich-putin-and' },
+  { key: 'tribunal', url: 'https://www.coe.int/en/web/special-tribunal-ukraine/about' },
+] as const;
 
-const sourceKeys = Object.keys(sources) as (keyof typeof sources)[];
+type SourceKey = (typeof sources)[number]['key'];
 
 export const CaseStudy = () => {
   const t = useTranslations('Analysis.caseStudies.ukraineConflict');
+
+  const cite = (key: SourceKey) => {
+    const index = sources.findIndex((source) => source.key === key);
+    return (
+      <sup className="ms-1">
+        <a href={sources[index].url} aria-label={t(`sources.${key}`)} className="underline hover:text-gray-600">
+          [{index + 1}]
+        </a>
+      </sup>
+    );
+  };
 
   return (
     <section className="mb-12">
@@ -24,15 +37,15 @@ export const CaseStudy = () => {
 
       <h3 className="text-xl font-normal mb-4">{t('what.title')}</h3>
       <div className="space-y-4 mb-10">
-        <p>{t('what.p1')}</p>
-        <p>{t('what.p2')}</p>
+        <p>{t('what.p1')}{cite('un')}</p>
+        <p>{t('what.p2')}{cite('truce')}</p>
         <p>{t('what.p3')}</p>
       </div>
 
       <h3 className="text-xl font-normal mb-4">{t('people.title')}</h3>
       <div className="space-y-4 mb-10">
-        <p>{t('people.p1')}</p>
-        <p>{t('people.p2')}</p>
+        <p>{t('people.p1')}{cite('ohchr')}</p>
+        <p>{t('people.p2')}{cite('icc')}</p>
       </div>
 
       <h3 className="text-xl font-normal mb-4">{t('views.title')}</h3>
@@ -61,21 +74,22 @@ export const CaseStudy = () => {
         {[0, 1, 2, 3, 4].map((index) => (
           <li key={index}>
             <strong>{t(`needs.items.${index}.title`)}:</strong> {t(`needs.items.${index}.text`)}
+            {index === 2 && cite('tribunal')}
           </li>
         ))}
       </ul>
       <p className="mb-10">{t('needs.closing')}</p>
 
       <h3 className="text-lg font-normal mb-3">{t('sources.title')}</h3>
-      <ul className="text-sm space-y-1">
-        {sourceKeys.map((key) => (
+      <ol className="list-decimal ps-5 text-sm space-y-1">
+        {sources.map(({ key, url }) => (
           <li key={key}>
-            <a href={sources[key]} className="underline hover:text-gray-600">
+            <a href={url} className="underline hover:text-gray-600">
               {t(`sources.${key}`)}
             </a>
           </li>
         ))}
-      </ul>
+      </ol>
     </section>
   );
 };

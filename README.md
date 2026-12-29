@@ -26,7 +26,7 @@ This project will:
 - [next-intl](https://next-intl-docs.vercel.app/) - Internationalization
 
 ### Prerequisites
-- Node.js 18.17 or later
+- Node.js 20.9 or later
 - npm 9.6.7 or later
 
 ### Installation
@@ -81,7 +81,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 You can reach the project creator through:
 - Email: bjorn.kenneth.holmstrom@gmail.com
-- [Discord Community](https://discord.gg/yQ76qBguMF) - Join our discussions.
 - GitHub Issues - For technical matters and bug reports
 
 ## Acknowledgments
